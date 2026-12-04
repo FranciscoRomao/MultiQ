@@ -24,9 +24,8 @@ class Checker:
     def translate_ZAIR_to_circuit(self, instructions: Dict, nqubits: int, architecture: Architecture) -> QuantumCircuit:
         """Translate ZAIR instructions to a Qiskit circuit.
 
-        The position of every atom is tracked through the program. The CZ gates of a Rydberg
-        pulse are derived from these positions, not from the instruction's declared pairs:
-        two atoms at the same Rydberg site of the pulsed zone interact.
+        Atom positions are tracked through the program. A Rydberg pulse applies a CZ to each
+        pair of atoms at the same Rydberg site of the pulsed zone.
         """
         circuit = QuantumCircuit(nqubits)
 
@@ -80,14 +79,13 @@ class Checker:
         for qubit, (slm_id, row, col) in enumerate(qubit_locs):
             slm = architecture.dict_SLM[slm_id]
             if slm.entanglement_id != zone_id:
-                continue  # in storage or in another entanglement zone: not affected by this pulse
+                continue  # not in the pulsed zone
 
             if (slm_id, row, col) in traps:
                 raise ReconstructionError(f"Rydberg instruction {instruction_id}: qubits {traps[(slm_id, row, col)]} "
                                           f"and {qubit} occupy the same trap {(slm_id, row, col)}.")
             traps[(slm_id, row, col)] = qubit
-            # A site is the same (row, col) across the SLMs of a zone that share a y offset,
-            # the grouping Architecture.entanglement_zone uses.
+            # A site is the same (row, col) in the SLMs of a zone that share a y offset.
             sites[(slm.location[1], row, col)].append(qubit)
 
         pairs = []
@@ -104,9 +102,7 @@ class Checker:
     def unsupported_reason(circuit: QuantumCircuit) -> str | None:
         """Why the circuit cannot be checked for unitary equivalence, or None if it can.
 
-        The compiled program has no measurements, resets or classical control, so a circuit
-        that still contains them (e.g. mid-circuit measurements; final ones are removed by
-        the planner) cannot be compared with it.
+        The compiled program has no measurements, resets or classical control.
         """
         non_unitary = sorted({instruction.operation.name for instruction in circuit.data
                               if instruction.operation.name in ("measure", "reset")
@@ -117,15 +113,14 @@ class Checker:
         return None
 
     def check_equivalence(self, circuit0: QuantumCircuit, circuit1: QuantumCircuit) -> bool:
-        """Check that circuit1, the circuit reconstructed from circuit0's compiled program, is equivalent to circuit0.
+        """Check equivalence of circuit0 and circuit1, its reconstruction from the compiled program.
 
-        The planner's transpile can elide SWAP gates into circuit0's final layout, a relabeling of the
-        output qubits. The compiled program runs circuit0's gates, so circuit1 gets the same layout:
-        QCEC would otherwise apply the relabeling to circuit0 only and report a false difference.
+        Transpiling can elide SWAP gates into circuit0's final layout. The compiled program runs
+        circuit0's gates, so circuit1 is compared under the same layout.
         """
         if circuit0.layout is not None and circuit1.layout is None:
             circuit1 = circuit1.copy()
-            circuit1._layout = circuit0.layout  # QuantumCircuit.layout is read-only; transpile sets _layout too
+            circuit1._layout = circuit0.layout  # layout is read-only
 
         result = qcec.verify(circuit0, circuit1,
                              run_alternating_checker=True,

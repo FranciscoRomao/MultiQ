@@ -108,9 +108,7 @@ class Orchestrator:
                 graphs_data_for_combine.append(
                     (r_idx, c_idx, tile_h_cells, tile_w_cells, intra_tile_graph, local_moves))
 
-        # A layer can have no forward movement in any tile (e.g. ZAC reuse keeps the atoms of
-        # consecutive gates in the entanglement zone). Its gates and reverse moves must still be
-        # routed, so only stop once every tile has finished.
+        # A layer can have no forward moves (reused atoms) but still has gates and reverse moves.
         if not self.active_tiles:
             return
 

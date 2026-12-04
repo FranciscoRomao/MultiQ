@@ -38,8 +38,7 @@ def _misplaced_moves(instructions):
 
 
 class GateLayerWithoutMovesTest(unittest.TestCase):
-    """Regression: a gate layer with no forward movement (atoms reused in the entanglement
-    zone) was skipped by route_layer, together with its Rydberg pulse and reverse moves."""
+    """A gate layer without forward moves, as with atoms reused in the entanglement zone."""
 
     @classmethod
     def setUpClass(cls):

@@ -79,11 +79,9 @@ class MultiQ:
                 verification_start = time.perf_counter()
                 checker = Checker(self.config)
 
-                # Check the compiled tiles: compile() schedules copies of the tiles in `bin`
-                # in worker processes, so only compiler.tiles hold the compiled instructions.
+                # compile() works on copies of the tiles in `bin`.
                 compiled_tiles = [tile for row in compiler.tiles for tile in row if tile]
                 for tile in compiled_tiles:
-                    # Keep the circuits of a failed check next to the bin's outputs for inspection.
                     bin_dir = os.path.join(self.config.results_dir, f"test_bin{idx}")
                     stem = os.path.splitext(os.path.basename(tile.source_name))[0]
                     original_file = os.path.join(bin_dir, f"{stem}_original.qasm")
@@ -127,7 +125,7 @@ class MultiQ:
             "placement": placement_time,
             "routing": routing_time,
             "verification": verification_time,
-            # Compile time only: the optional checker is reported separately above.
+            # Excludes verification.
             "total": time.perf_counter() - total_start - verification_time,
         }
 

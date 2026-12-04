@@ -76,8 +76,7 @@ class TranslateTest(unittest.TestCase):
 
 
 class ElidedSwapTest(unittest.TestCase):
-    """Regression: the planner's transpile elides SWAPs into a final layout (an output relabeling).
-    The compiled program runs the transpiled gates, so the check must not count the layout as a difference."""
+    """A SWAP elided into the final layout by transpiling is not a difference."""
 
     def setUp(self):
         circuit = QuantumCircuit(3)
@@ -90,7 +89,7 @@ class ElidedSwapTest(unittest.TestCase):
         self.assertNotEqual(self.original.layout.final_index_layout(), [0, 1, 2])  # the SWAP was elided
 
     def _reconstruction(self, original):
-        """The original's gates without its layout, as translate_ZAIR_to_circuit returns them."""
+        """The original's gates without its layout."""
         reconstruction = QuantumCircuit(original.num_qubits)
         for instruction in original.data:
             qubits = [original.find_bit(q).index for q in instruction.qubits]
@@ -110,7 +109,7 @@ class ElidedSwapTest(unittest.TestCase):
 
 
 class CompiledTilesTest(unittest.TestCase):
-    """Regression: the checker must verify the compiled tiles (it used to see empty, uncompiled copies)."""
+    """Verification runs on the compiled tiles."""
 
     def test_compiled_circuits_are_equivalent(self):
         from multiq.multiq import MultiQ
