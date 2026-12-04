@@ -10,7 +10,7 @@ from multiq.compiler.orchestrator import Orchestrator
 from multiq.animator.animator import Animator
 from multiq.configuration import MultiQConfig
 from multiq.compiler.scheduler import CircuitSelector
-from multiq.checker import Checker
+from multiq.checker import Checker, ReconstructionError
 from multiq.simulator import Simulator
 
 logger = logging.getLogger("multiq")
@@ -83,15 +83,29 @@ class MultiQ:
                 # in worker processes, so only compiler.tiles hold the compiled instructions.
                 compiled_tiles = [tile for row in compiler.tiles for tile in row if tile]
                 for tile in compiled_tiles:
-                    translated_circuit = checker.translate_ZAIR_to_circuit(tile.result_json['instructions'], tile.n_q)
+                    # Keep the circuits of a failed check next to the bin's outputs for inspection.
+                    bin_dir = os.path.join(self.config.results_dir, f"test_bin{idx}")
+                    stem = os.path.splitext(os.path.basename(tile.source_name))[0]
+                    original_file = os.path.join(bin_dir, f"{stem}_original.qasm")
+                    compiled_file = os.path.join(bin_dir, f"{stem}_compiled.qasm")
+
+                    unsupported = checker.unsupported_reason(tile.circuit)
+                    if unsupported:
+                        logger.warning(f"Tile {tile.source_name} not verified: the circuit {unsupported}.")
+                        continue
+
+                    try:
+                        translated_circuit = checker.translate_ZAIR_to_circuit(
+                            tile.result_json['instructions'], tile.n_q, tile.architecture)
+                    except ReconstructionError as e:
+                        qasm2.dump(tile.circuit, original_file)
+                        logger.error(f"Tile {tile.source_name} failed verification: {e} "
+                                     f"Original circuit written to {original_file}.")
+                        continue
+
                     equivalence = checker.check_equivalence(tile.circuit, translated_circuit)
-    
+
                     if not equivalence:
-                        # Keep both circuits next to the bin's outputs for inspection.
-                        bin_dir = os.path.join(self.config.results_dir, f"test_bin{idx}")
-                        stem = os.path.splitext(os.path.basename(tile.source_name))[0]
-                        original_file = os.path.join(bin_dir, f"{stem}_original.qasm")
-                        compiled_file = os.path.join(bin_dir, f"{stem}_compiled.qasm")
                         qasm2.dump(tile.circuit, original_file)
                         qasm2.dump(translated_circuit, compiled_file)
                         logger.error(f"Tile {tile.source_name} is not equivalent after compilation! "
