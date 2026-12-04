@@ -67,6 +67,16 @@ The versions and the changes made to each baseline are listed in `compilers/READ
    uv pip install --python compilers/atomique/.venv/bin/python -r compilers/atomique/requirements-runner.txt
    ```
 
+   **macOS on Apple Silicon:** Qiskit 0.38 depends on `tweedledum`, which has no prebuilt arm64 wheel, and its source distribution fails to build. Create this environment with an x86_64 Python instead, which runs through Rosetta 2. The main MultiQ environment from step 2 stays native.
+
+   ```bash
+   softwareupdate --install-rosetta --agree-to-license   # only if Rosetta 2 is not installed yet
+   uv venv --clear --python cpython-3.10-macos-x86_64-none compilers/atomique/.venv
+   uv pip install --python compilers/atomique/.venv/bin/python -r compilers/atomique/requirements-runner.txt
+   ```
+
+   This only changes how fast Atomique compiles, not the results in Figure 1, which reports modeled circuit duration rather than compile time.
+
    Atomique is only used by the introduction experiment (Figure 1). This step can be skipped if Figure 1 is not regenerated.
 
 ## Reproducing the results
