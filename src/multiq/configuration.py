@@ -49,7 +49,6 @@ class MultiQConfig:
     use_window: bool
     window_size: int
     enable_verification: bool
-    multiq_check: bool
     l2: bool
     physical_cell_width_um: float
     physical_cell_height_um: float

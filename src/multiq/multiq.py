@@ -45,6 +45,7 @@ class MultiQ:
         scheduling_time = 0.0
         placement_time = 0.0
         routing_time = 0.0
+        verification_time = 0.0
 
         for idx, bin in enumerate(self.bins):
             logger.info(f"Starting compilation for bin {idx} with {len(bin)} tiles")
@@ -72,10 +73,14 @@ class MultiQ:
                     with open(fidelity_file, 'w') as f:  
                         json.dump(fidelity_result, f, indent = 2)
                     
-            if self.config.multiq_check:
+            if self.config.enable_verification:
+                verification_start = time.perf_counter()
                 checker = Checker(self.config)
-    
-                for tile_idx, tile in enumerate(bin):
+
+                # Check the compiled tiles: compile() schedules copies of the tiles in `bin`
+                # in worker processes, so only compiler.tiles hold the compiled instructions.
+                compiled_tiles = [tile for row in compiler.tiles for tile in row if tile]
+                for tile in compiled_tiles:
                     translated_circuit = checker.translate_ZAIR_to_circuit(tile.result_json['instructions'], tile.n_q)
                     equivalence = checker.check_equivalence(tile.circuit, translated_circuit)
     
@@ -86,7 +91,9 @@ class MultiQ:
                         translated_circuit.draw(output='mpl', filename=f"translated_circuit.png")
                     else:
                         logger.info(f"Tile {tile.source_name} is equivalent after compilation.")
-            
+
+                verification_time += time.perf_counter() - verification_start
+
             if self.config.animation:
                 logger.info(f"Producing animation...")
                 anim = Animator(self.config, self.config.grid_rows, self.config.grid_cols)
@@ -98,7 +105,9 @@ class MultiQ:
             "scheduling": scheduling_time,
             "placement": placement_time,
             "routing": routing_time,
-            "total": time.perf_counter() - total_start,
+            "verification": verification_time,
+            # Compile time only: the optional checker is reported separately above.
+            "total": time.perf_counter() - total_start - verification_time,
         }
 
         return output_files

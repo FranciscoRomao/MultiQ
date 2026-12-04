@@ -3,7 +3,7 @@ aod_minimum_separation: 2
 arch_padding: 0
 cooling_rate: 0.9
 dynamic_placement: true
-enable_verification: true
+enable_verification: false
 entanglement_height: 40
 entanglement_site_separation:
 - 12
@@ -20,7 +20,6 @@ l2: false
 layer_split_window: 10
 max_iterations: 1000
 max_iterations_per_temp: 3
-multiq_check: false
 no_row1q_gates: false
 num_aods: 1
 perf_weight: 1

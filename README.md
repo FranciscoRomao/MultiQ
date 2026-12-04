@@ -148,7 +148,7 @@ The main configuration parameters are:
 | `fidelity_1q_gate`, `fidelity_2q_gate`, `fidelity_atom_transfer` | Hardware error model |
 | `perf_weight` | Weight of single-circuit performance against spatial utilization in the planner (Section 5.2) |
 | `selection_algorithm` | Bundling algorithm, `fifo` or simulated annealing (`sa`) |
-| `enable_verification` | Run the checker on the compiled program |
+| `enable_verification` | Run the checker on each compiled circuit (off in the supplied configs; the time is reported separately, not in the compile time) |
 
 ## Citation
 
