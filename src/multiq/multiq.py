@@ -3,6 +3,8 @@ import os
 import json
 import time
 
+from qiskit import qasm2
+
 from multiq.compiler.planner import Planner
 from multiq.compiler.orchestrator import Orchestrator
 from multiq.animator.animator import Animator
@@ -85,10 +87,15 @@ class MultiQ:
                     equivalence = checker.check_equivalence(tile.circuit, translated_circuit)
     
                     if not equivalence:
-                        logger.error(f"Tile {tile.source_name} is not equivalent after compilation!")
-                        logger.error(f"Skipping animation and exiting.")
-                        tile.circuit.draw(output='mpl', filename=f"original_circuit.png")
-                        translated_circuit.draw(output='mpl', filename=f"translated_circuit.png")
+                        # Keep both circuits next to the bin's outputs for inspection.
+                        bin_dir = os.path.join(self.config.results_dir, f"test_bin{idx}")
+                        stem = os.path.splitext(os.path.basename(tile.source_name))[0]
+                        original_file = os.path.join(bin_dir, f"{stem}_original.qasm")
+                        compiled_file = os.path.join(bin_dir, f"{stem}_compiled.qasm")
+                        qasm2.dump(tile.circuit, original_file)
+                        qasm2.dump(translated_circuit, compiled_file)
+                        logger.error(f"Tile {tile.source_name} is not equivalent after compilation! "
+                                     f"Original and compiled circuits written to {original_file} and {compiled_file}.")
                     else:
                         logger.info(f"Tile {tile.source_name} is equivalent after compilation.")
 
