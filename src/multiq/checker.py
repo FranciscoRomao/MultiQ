@@ -117,7 +117,16 @@ class Checker:
         return None
 
     def check_equivalence(self, circuit0: QuantumCircuit, circuit1: QuantumCircuit) -> bool:
-        """Check equivalence of two circuits with QCEC."""
+        """Check that circuit1, the circuit reconstructed from circuit0's compiled program, is equivalent to circuit0.
+
+        The planner's transpile can elide SWAP gates into circuit0's final layout, a relabeling of the
+        output qubits. The compiled program runs circuit0's gates, so circuit1 gets the same layout:
+        QCEC would otherwise apply the relabeling to circuit0 only and report a false difference.
+        """
+        if circuit0.layout is not None and circuit1.layout is None:
+            circuit1 = circuit1.copy()
+            circuit1._layout = circuit0.layout  # QuantumCircuit.layout is read-only; transpile sets _layout too
+
         result = qcec.verify(circuit0, circuit1,
                              run_alternating_checker=True,
                              run_zx_checker=True,

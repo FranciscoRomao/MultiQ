@@ -3,7 +3,7 @@ import os
 import tempfile
 import unittest
 
-from qiskit import QuantumCircuit
+from qiskit import QuantumCircuit, transpile
 from zac.ds.architecture import Architecture
 
 from multiq.checker import Checker, ReconstructionError
@@ -73,6 +73,40 @@ class TranslateTest(unittest.TestCase):
         unitary = QuantumCircuit(2)
         unitary.cz(0, 1)
         self.assertIsNone(Checker.unsupported_reason(unitary))
+
+
+class ElidedSwapTest(unittest.TestCase):
+    """Regression: the planner's transpile elides SWAPs into a final layout (an output relabeling).
+    The compiled program runs the transpiled gates, so the check must not count the layout as a difference."""
+
+    def setUp(self):
+        circuit = QuantumCircuit(3)
+        circuit.h(0)
+        circuit.cz(0, 1)
+        circuit.swap(0, 2)
+        circuit.rx(0.3, 0)
+        circuit.cz(0, 1)
+        self.original = transpile(circuit, basis_gates=["cz", "u3"], optimization_level=3, seed_transpiler=0)
+        self.assertNotEqual(self.original.layout.final_index_layout(), [0, 1, 2])  # the SWAP was elided
+
+    def _reconstruction(self, original):
+        """The original's gates without its layout, as translate_ZAIR_to_circuit returns them."""
+        reconstruction = QuantumCircuit(original.num_qubits)
+        for instruction in original.data:
+            qubits = [original.find_bit(q).index for q in instruction.qubits]
+            if instruction.operation.name == "cz":
+                reconstruction.cz(*qubits)
+            else:
+                reconstruction.u(*instruction.operation.params, qubits[0])
+        return reconstruction
+
+    def test_same_gates_are_equivalent(self):
+        self.assertTrue(Checker(config=None).check_equivalence(self.original, self._reconstruction(self.original)))
+
+    def test_different_gates_are_not_equivalent(self):
+        reconstruction = self._reconstruction(self.original)
+        reconstruction.cz(0, 2)
+        self.assertFalse(Checker(config=None).check_equivalence(self.original, reconstruction))
 
 
 class CompiledTilesTest(unittest.TestCase):
