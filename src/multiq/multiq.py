@@ -1,6 +1,7 @@
 import logging
 import os
 import json
+import random
 import time
 
 from qiskit import qasm2
@@ -21,6 +22,9 @@ class MultiQ:
 
     def set_inputs(self, input_files: list[str]) -> list[list]:
 
+        # Seeding here makes each compilation independent of what ran before it in the same process.
+        random.seed(self.config.seed)
+
         total_start = time.perf_counter()
 
         planning_start = time.perf_counter()
@@ -33,7 +37,7 @@ class MultiQ:
         self.selector = CircuitSelector(self.config)
 
         # The selector cost can become negative in some cases, which does not seem to affect results.
-        self.bins = self.selector.select(tiles)
+        self.bins = self.selector.select(tiles, seed=self.config.seed)
         bundling_time = time.perf_counter() - bundling_start
 
         logger.debug("Bundled tiles:")
@@ -48,6 +52,8 @@ class MultiQ:
         placement_time = 0.0
         routing_time = 0.0
         verification_time = 0.0
+        # Checker verdict per input circuit: "equivalent", "not equivalent", or why it was not verified.
+        self.verification = {}
 
         for idx, bin in enumerate(self.bins):
             logger.info(f"Starting compilation for bin {idx} with {len(bin)} tiles")
@@ -90,6 +96,7 @@ class MultiQ:
                     unsupported = checker.unsupported_reason(tile.circuit)
                     if unsupported:
                         logger.warning(f"Tile {tile.source_name} not verified: the circuit {unsupported}.")
+                        self.verification[tile.source_name] = f"not verified (the circuit {unsupported})"
                         continue
 
                     try:
@@ -99,10 +106,12 @@ class MultiQ:
                         qasm2.dump(tile.circuit, original_file)
                         logger.error(f"Tile {tile.source_name} failed verification: {e} "
                                      f"Original circuit written to {original_file}.")
+                        self.verification[tile.source_name] = "not equivalent (compiled program could not be translated back)"
                         continue
 
                     equivalence = checker.check_equivalence(tile.circuit, translated_circuit)
 
+                    self.verification[tile.source_name] = "equivalent" if equivalence else "not equivalent"
                     if not equivalence:
                         qasm2.dump(tile.circuit, original_file)
                         qasm2.dump(translated_circuit, compiled_file)

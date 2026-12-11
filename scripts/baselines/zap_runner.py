@@ -244,7 +244,11 @@ def run_zap_merge_benchmarks(benchmark_set: list[str], arch_spec_path: str, outp
         metrics = _compile_one(merged_path, architecture)
     except Exception as e:
         # ZAP's baseline placer can run out of candidate pairs on the largest merged circuits.
-        warn("ZAP", f"could not compile merged set of size {len(benchmark_set)} ({e}), skipping")
+        warn(
+            "ZAP",
+            f"could not compile merged set of size {len(benchmark_set)} ({e}), skipping. "
+            "Expected: a known limitation of the ZAP baseline, not a MultiQ error (drawn as x in Figure 12).",
+        )
         return
 
     data = pd.DataFrame(

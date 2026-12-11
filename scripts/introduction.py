@@ -5,7 +5,7 @@ import os
 import numpy as np
 import pandas as pd
 
-from baselines.atomique_runner import run_atomique_single_benchmarks, ATOMIQUE_TIMEOUT
+from baselines.atomique_runner import run_atomique_single_benchmarks, atomique_unavailable_reason, ATOMIQUE_TIMEOUT
 from baselines.zac_runner import run_zac
 from framework.grid import Grid
 from plotting import utils
@@ -97,8 +97,11 @@ def run_pachinqo_introduction():
 
 def run_atomique_introduction():
     output_file = f"{RESULTS_DIR}/atomique_preeval.csv"
-    if os.path.isfile(output_file):
-        os.remove(output_file)
+    reason = atomique_unavailable_reason()
+    if reason:
+        # Atomique is optional (README, installation step 3), so Figure 1 is plotted without it.
+        warn("Atomique", f"environment not installed: {reason}. Skipping Atomique, Figure 1 is plotted without it (see README, installation step 3)")
+        return
     for i, n, size, bench_type in _runs():
         step("Atomique", i, n, f"{bench_type}-{size}")
         try:
@@ -118,15 +121,17 @@ def run_introduction():
 def plot_introduction():
     fig, [ax0, ax1] = utils.gen_subplots(1, 2, figsize=(6, 4.5), height_ratios=[0.9025, 0.95])
 
-    eval_functions.plot_fidelity_vs_circuit_size_zac_pachinqo_atomique(ax0, title="(a) Fidelity vs Circuit size")
+    compilers = eval_functions.plot_fidelity_vs_circuit_size_zac_pachinqo_atomique(ax0, title="(a) Fidelity vs Circuit size")
     eval_functions.plot_execution_time_vs_circuit_size_zac_pachinqo_atomique(ax1, title="(b) Execution time vs Circuit size")
+    if "Atomique" not in compilers:
+        warn("Atomique", "no Atomique results, Figure 1 is plotted with ZAC and PachinQo only")
 
     ax0.tick_params(axis="x", bottom=False, labelbottom=False)
     ax0.set_xlabel(None)
 
     fig.tight_layout(rect=(-0.02, 0.035, 1.03, 1.02), h_pad=0.2)
     fig.legend(loc="lower center", bbox_to_anchor=(0.52, -0.01), ncol=4, fontsize=12, frameon=True,
-               labels=["ZAC", "PachinQo", "Atomique", "Average"])
+               labels=[*[{"Pachinqo": "PachinQo"}.get(c, c) for c in compilers], "Average"])
 
     os.makedirs("results/plots", exist_ok=True)
     fig.savefig("results/plots/introduction_plots.pdf", format="pdf")

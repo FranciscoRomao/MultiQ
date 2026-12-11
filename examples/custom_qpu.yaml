@@ -1,0 +1,67 @@
+# Example of a QPU that differs from the one in the paper (config/multiq/e2e_config.yaml):
+# a larger array, two AODs, a different error model, and simulated-annealing bundling.
+# Used by: uv run python scripts/run_custom.py --config examples/custom_qpu.yaml <circuits>
+# The parameters are described in the README ("Using MultiQ on other circuits").
+
+# QPU geometry (um). The paper's QPU is 230 x 155 with a 40 um entanglement zone.
+qpu_width: 300
+qpu_height: 220
+entanglement_height: 60
+zone_separation: 10
+entanglement_site_separation: [12, 10]
+storage_site_separation: [3, 3]
+aod_minimum_separation: 2
+num_aods: 2
+
+# Storage zones: 1 (single, on one side of the entanglement zone) or 2 (double, one on each side).
+# grid_cols and the storage zone size are computed by the planner from the QPU geometry.
+grid_rows: 2
+grid_cols: 14
+storage_zone_cols: null
+storage_zone_rows: null
+physical_cell_width_um: 6
+physical_cell_height_um: 95.0
+
+# Error model and timings (us). The paper uses 0.9991 / 0.9955 / 0.999 and a 1.5 s coherence time.
+fidelity_1q_gate: 0.9995
+fidelity_2q_gate: 0.998
+fidelity_atom_transfer: 0.9995
+time_coherence: 1.0e6
+time_1q_gate: 52
+time_1qGate: 52
+time_rydberg: 0.36
+time_atom_transfer: 15
+r1q_time: 52
+
+# Planner and bundler
+perf_weight: 0.4
+layer_split_window: 10
+zone_centering: [0, 1]
+selection_algorithm: sa        # fifo or sa (simulated annealing)
+perf_weight_selector: 0.6      # weight of temporal against spatial utilization in sa
+initial_temperature: 10
+final_temperature: 0.5
+cooling_rate: 0.9
+max_iterations: 1000
+max_iterations_per_temp: 3
+seed: 42
+
+# Placement, scheduling and routing (same as the paper)
+dynamic_placement: true
+trivial_placement: false
+use_window: true
+window_size: 1000
+l2: false
+scheduling_strategy: asap
+reuse: true
+resyn: true
+no_row1q_gates: false
+routing_strategy: maximalis_sort
+has_dependency: true
+
+# Output
+enable_verification: true
+animation: false
+arch_padding: 0
+tmp_arch_file: config/zac/tmp_architecture.json
+results_dir: results/custom

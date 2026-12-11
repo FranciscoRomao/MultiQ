@@ -106,7 +106,7 @@ class CircuitSelector:
                 iteration += 1
                 
                 logger.debug(f"Iteration {iteration}: Generating neighbor at T={temperature:.2f}")
-                changed_bins = self._generate_neighbor(temperature, seed)
+                changed_bins = self._generate_neighbor(temperature)
                 
                 if changed_bins is None:
                     temp_generation_failures += 1
@@ -385,11 +385,8 @@ class CircuitSelector:
         
         return delta_cost
     
-    def _generate_neighbor(self, temperature: float, seed: Optional[int] = None) -> Optional[List[int]]:
+    def _generate_neighbor(self, temperature: float) -> Optional[List[int]]:
         """Apply a random neighbour move and return the changed bins, or None on failure."""
-        if seed is not None:
-            random.seed(seed)
-
         num_tiles = len(self.tiles)
         if num_tiles == 0:
             return None

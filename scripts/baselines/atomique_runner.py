@@ -13,6 +13,18 @@ ATOMIQUE_VENV_PYTHON = os.path.join(_REPO_ROOT, "compilers/atomique/.venv/bin/py
 ATOMIQUE_TIMEOUT = 30 * 60  # seconds
 
 
+def atomique_unavailable_reason():
+    """Return why the Atomique environment cannot be used, or None if it works."""
+    if not os.path.isfile(ATOMIQUE_VENV_PYTHON):
+        return f"{os.path.relpath(ATOMIQUE_VENV_PYTHON, _REPO_ROOT)} does not exist"
+    result = subprocess.run([ATOMIQUE_VENV_PYTHON, "-c", "import compilers.atomique.driver"],
+                            cwd=_REPO_ROOT, capture_output=True, text=True)
+    if result.returncode != 0:
+        lines = result.stderr.strip().splitlines()
+        return f"its driver cannot be imported ({lines[-1] if lines else 'unknown error'})"
+    return None
+
+
 def _parse_benchmark_type(benchmark_file: str) -> str:
     """Strip a trailing "-<size>" or "_n<size>" from the file name to get the benchmark type."""
     name = os.path.basename(benchmark_file).rsplit(".", 1)[0]

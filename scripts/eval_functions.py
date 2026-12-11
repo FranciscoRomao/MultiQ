@@ -16,19 +16,33 @@ warnings.simplefilter(action='ignore', category=FutureWarning)
     
 
 
+def _introduction_data(metric, scales):
+    """Mean of `metric` per circuit size and compiler for Figure 1, plus the average over the compilers.
+
+    scales maps each compiler's display name to the factor that converts its unit. Atomique is optional,
+    so its results are left out if they are missing."""
+    files = {"ZAC": "results/preeval/zac_preeval.csv",
+             "Pachinqo": "results/preeval/pachinqo_preeval.csv",
+             "Atomique": "results/preeval/atomique_preeval.csv"}
+    data = {}
+    for compiler, path in files.items():
+        if compiler == "Atomique" and not os.path.isfile(path):
+            continue
+        data[compiler] = pd.read_csv(path)
+
+    df = pd.DataFrame(columns=['nqubits', metric, 'compiler'])
+    for nqubits in data["ZAC"]['nqubits'].unique():
+        values = [data[c][data[c]['nqubits'] == nqubits][metric].mean() * scales[c] for c in data]
+        for compiler, value in zip(data, values):
+            df.loc[len(df)] = [nqubits, value, compiler]
+        df.loc[len(df)] = [nqubits, sum(values) / len(values), 'Average']
+    return df, list(data)
+
+
 def plot_execution_time_vs_circuit_size_zac_pachinqo_atomique(ax, title):
-    data_zac = pd.read_csv("results/preeval/zac_preeval.csv")
-    data_pachinqo = pd.read_csv("results/preeval/pachinqo_preeval.csv")
-    data_atomique = pd.read_csv("results/preeval/atomique_preeval.csv")
+    # ZAC and PachinQo report us, Atomique reports s; the plot is in ms.
+    df, compilers = _introduction_data('execution_time', {"ZAC": 1 / 1000, "Pachinqo": 1 / 1000, "Atomique": 1000})
 
-    df = pd.DataFrame(columns=['nqubits', 'execution_time', 'compiler'])
-
-    for nqubits in data_zac['nqubits'].unique():
-        df.loc[len(df)] = [nqubits, data_zac[data_zac['nqubits'] == nqubits]['execution_time'].mean() / 1000, 'ZAC']
-        df.loc[len(df)] = [nqubits, data_pachinqo[data_pachinqo['nqubits'] == nqubits]['execution_time'].mean() / 1000, 'Pachinqo']
-        df.loc[len(df)] = [nqubits, data_atomique[data_atomique['nqubits'] == nqubits]['execution_time'].mean() * 1000, 'Atomique']
-        df.loc[len(df)] = [nqubits, (data_zac[data_zac['nqubits'] == nqubits]['execution_time'].mean()/1000 + data_pachinqo[data_pachinqo['nqubits'] == nqubits]['execution_time'].mean()/1000 + data_atomique[data_atomique['nqubits'] == nqubits]['execution_time'].mean()*1000)/3, 'Average']
-        
     
     df = df[df['nqubits'] != 20]
     df = df[df['nqubits'] != 10]
@@ -93,18 +107,7 @@ def plot_execution_time_vs_circuit_size_zac_pachinqo_atomique(ax, title):
 
 
 def plot_fidelity_vs_circuit_size_zac_pachinqo_atomique(ax, title):
-    data_zac = pd.read_csv("results/preeval/zac_preeval.csv")
-    data_pachinqo = pd.read_csv("results/preeval/pachinqo_preeval.csv")
-    data_atomique = pd.read_csv("results/preeval/atomique_preeval.csv")
-
-    df = pd.DataFrame(columns=['nqubits', 'total_fidelity', 'compiler'])
-
-    for nqubits in data_zac['nqubits'].unique():
-        df.loc[len(df)] = [nqubits, data_zac[data_zac['nqubits'] == nqubits]['total_fidelity'].mean(), 'ZAC']
-        df.loc[len(df)] = [nqubits, data_pachinqo[data_pachinqo['nqubits'] == nqubits]['total_fidelity'].mean(), 'Pachinqo']
-        df.loc[len(df)] = [nqubits, data_atomique[data_atomique['nqubits'] == nqubits]['total_fidelity'].mean(), 'Atomique']
-
-        df.loc[len(df)] = [nqubits, (data_zac[data_zac['nqubits'] == nqubits]['total_fidelity'].mean() + data_pachinqo[data_pachinqo['nqubits'] == nqubits]['total_fidelity'].mean() + data_atomique[data_atomique['nqubits'] == nqubits]['total_fidelity'].mean())/3, 'Average']
+    df, compilers = _introduction_data('total_fidelity', {"ZAC": 1, "Pachinqo": 1, "Atomique": 1})
 
         
 
@@ -152,6 +155,8 @@ def plot_fidelity_vs_circuit_size_zac_pachinqo_atomique(ax, title):
     
     ax.plot(3.35, 0.08, marker='X', markersize=9, color='red', markeredgecolor='black', markeredgewidth=0.5)
     ax.annotate('170-qubit circuit \n 0.08 fidelity', xy=(3.375, 0.12), xytext=(3.65, 0.4), horizontalalignment='center', arrowprops=dict(color='black', arrowstyle='simple,head_length=0.7,head_width=0.6,tail_width=0.24', mutation_scale=20))
+
+    return compilers
 
 
     
@@ -250,12 +255,11 @@ def plot_bundler_space_util(ax, title):
     df = pd.DataFrame(columns=['set_size', 'selector_algo','spatial_util'])
     
     for set_size in data[data['selector_algo'] == 'fifo']['set_size'].unique():
-        sum_widths = 0
-        for bin in data[data['selector_algo'] == 'fifo']['bin_idx'].unique():
-            data_snip = data[(data['selector_algo'] == 'fifo') & (data['set_size'] == set_size) & (data['bin_idx'] == bin)]
-            sum_widths += sum(data_snip['tile_width'])
-        
-        bin_utilization = sum_widths/(len(data[data['selector_algo'] == 'fifo'][data['set_size'] == set_size]['bin_idx']) * (qpu_width*nrows)) * 100
+        data_snip = data[(data['selector_algo'] == 'fifo') & (data['set_size'] == set_size)]
+        sum_widths = sum(data_snip['tile_width'])
+
+        # Same as for SA below: total tile width over the width of all bins (not of all circuits).
+        bin_utilization = sum_widths/(len(data_snip['bin_idx'].unique()) * (qpu_width*nrows)) * 100
         df.loc[len(df)] = [set_size, 'fifo', bin_utilization]
 
     for set_size in data[data['selector_algo'] == 'sa']['set_size'].unique():
@@ -1069,12 +1073,10 @@ def plot_e2e_results_total_runtime(ax, title, set_size, include_pachinqo=False, 
 
 
 
-    print(f'(Set 4) MultiQ (2 Row) vs ZAC (times faster) {df[df["compiler"] == "ZAC"][df["set_size"] == "Set 4"]["phase_duration"].sum() / df[df["compiler"] == "MultiQ(2 Row)"][df["set_size"] == "Set 4"]['phase_duration'].sum():.1f}')
-    print(f'(Set 6) MultiQ (2 Row) vs ZAC (times faster) {df[df["compiler"] == "ZAC"][df["set_size"] == "Set 6"]["phase_duration"].sum() / df[df["compiler"] == "MultiQ(2 Row)"][df["set_size"] == "Set 6"]['phase_duration'].sum():.1f}')
-    print(f'(Set 8) MultiQ (2 Row) vs ZAC (times faster) {df[df["compiler"] == "ZAC"][df["set_size"] == "Set 8"]["phase_duration"].sum() / df[df["compiler"] == "MultiQ(2 Row)"][df["set_size"] == "Set 8"]['phase_duration'].sum():.1f}')
-    print(f'(Set 10) MultiQ (2 Row) vs ZAC (times faster) {df[df["compiler"] == "ZAC"][df["set_size"] == "Set 10"]["phase_duration"].sum() / df[df["compiler"] == "MultiQ(2 Row)"][df["set_size"] == "Set 10"]['phase_duration'].sum():.1f}')
-    print(f'(Set 12) MultiQ (2 Row) vs ZAC (times faster) {df[df["compiler"] == "ZAC"][df["set_size"] == "Set 12"]["phase_duration"].sum() / df[df["compiler"] == "MultiQ(2 Row)"][df["set_size"] == "Set 12"]['phase_duration'].sum():.1f}')
-    print(f'(Set 12) MultiQ (2 Row) vs ZAC (times faster) {df[df["compiler"] == "ZAC"][df["set_size"] == "Set 14"]["phase_duration"].sum() / df[df["compiler"] == "MultiQ(2 Row)"][df["set_size"] == "Set 14"]['phase_duration'].sum():.1f}')
+    for size in set_size:
+        zac = df[(df['compiler'] == 'ZAC') & (df['set_size'] == f'Set {size}')]['phase_duration'].sum()
+        multiq = df[(df['compiler'] == 'MultiQ(2 Row)') & (df['set_size'] == f'Set {size}')]['phase_duration'].sum()
+        print(f'(Set {size}) MultiQ (2 Row) vs ZAC (times faster) {zac / multiq:.1f}')
     ax.set_ylim(0, 1300)
     
     if include_pachinqo:

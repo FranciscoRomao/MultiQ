@@ -1,4 +1,5 @@
 import argparse
+import glob
 import logging
 import os
 import random
@@ -286,8 +287,6 @@ def run_multiq_rows_sweep():
                 yaml.dump(config, file)
 
             results_file = os.path.join(os.path.dirname(__file__), f"../results/multiq/rows_sweep_{actual_rows}rows.csv")
-            if os.path.isfile(results_file):
-                os.remove(results_file)  # run_multiq appends to the file.
 
             step("MultiQ", target_idx + 1, len(ROWS_SWEEP_TARGETS), f"{actual_rows} storage rows (target {target_rows})")
             try:
@@ -1057,6 +1056,13 @@ class Experiment:
     description: str
     data_fn: callable = None
     plot_fn: callable = None
+    # Result files (globs, relative to the repository root) written by data_fn. The runners append to them,
+    # so they are deleted before data_fn runs again.
+    results: tuple = ()
+
+
+def _baseline_results(name, compilers=("zac", "pachinqo", "powermove", "qmap", "zap", "multiq")):
+    return tuple(f"results/{compiler}/{name}" for compiler in compilers)
 
 
 # Order matters: e2e plots need rows_sweep data, and later entries reuse e2e data.
@@ -1066,22 +1072,57 @@ EXPERIMENTS = [
         "Figure 1: fidelity and execution time vs. circuit size (ZAC, PachinQo, Atomique)",
         data_fn=run_introduction,
         plot_fn=plot_introduction,
+        results=("results/preeval/*_preeval.csv",),
     ),
-    Experiment("rows_sweep", "Figure 9 (c): MultiQ fidelity vs. storage-zone rows", data_fn=run_multiq_rows_sweep),
+    Experiment(
+        "rows_sweep",
+        "Figure 9 (c): MultiQ fidelity vs. storage-zone rows",
+        data_fn=run_multiq_rows_sweep,
+        results=("results/multiq/rows_sweep_*rows.csv",),
+    ),
     Experiment(
         "e2e",
         "Figure 9: end-to-end fidelity and circuit duration, MultiQ vs. baselines",
         data_fn=run_end_to_end_evaluation,
         plot_fn=plot_e2e_detailed,
+        results=_baseline_results("e2e_results.csv"),
     ),
     Experiment("e2e_total_runtime", "Figure 8: end-to-end total runtime (uses e2e data)", plot_fn=plot_e2e_total_runtime),
     Experiment("e2e_means_table", "Table 4: fidelity and execution time means (uses e2e data)", plot_fn=generate_e2e_means_table),
     Experiment("e2e_detailed_full", "Figure 17: per-benchmark fidelity and duration (uses e2e data)", plot_fn=plot_e2e_detailed_full),
-    Experiment("planner", "Figure 10: virtual layout planner", data_fn=run_planner_eval, plot_fn=plot_planner),
-    Experiment("bundler", "Figure 11: circuit bundler", data_fn=run_bundler_eval, plot_fn=plot_bundler),
-    Experiment("controller", "Figure 12: controller", data_fn=run_controller_eval, plot_fn=plot_controller_eval),
-    Experiment("overhead_circuit_size", "Figure 13 (b): overhead vs. circuit size", data_fn=run_multiq_overhead_vs_circuit_size),
-    Experiment("overhead_qpu_size", "Figure 13 (c): overhead vs. QPU size", data_fn=run_multiq_overhead_vs_qpu_size),
+    Experiment(
+        "planner",
+        "Figure 10: virtual layout planner",
+        data_fn=run_planner_eval,
+        plot_fn=plot_planner,
+        results=("results/multiq/planner_results.csv",),
+    ),
+    Experiment(
+        "bundler",
+        "Figure 11: circuit bundler",
+        data_fn=run_bundler_eval,
+        plot_fn=plot_bundler,
+        results=("results/multiq/bundler_results.csv",),
+    ),
+    Experiment(
+        "controller",
+        "Figure 12: controller",
+        data_fn=run_controller_eval,
+        plot_fn=plot_controller_eval,
+        results=_baseline_results("controller_results.csv", compilers=("zac", "powermove", "qmap", "zap")),
+    ),
+    Experiment(
+        "overhead_circuit_size",
+        "Figure 13 (b): overhead vs. circuit size",
+        data_fn=run_multiq_overhead_vs_circuit_size,
+        results=("results/multiq/overhead_by_circuit_size_*q.csv",),
+    ),
+    Experiment(
+        "overhead_qpu_size",
+        "Figure 13 (c): overhead vs. QPU size",
+        data_fn=run_multiq_overhead_vs_qpu_size,
+        results=("results/multiq/overhead_by_qpu_size_*q.csv",),
+    ),
     Experiment(
         "overhead_combined",
         "Figure 13: MultiQ classical overhead breakdown (uses e2e and overhead_* data)",
@@ -1091,6 +1132,13 @@ EXPERIMENTS = [
 
 
 LOGS_DIR = os.path.join(os.path.dirname(__file__), "..", "results/logs")
+REPO_ROOT = os.path.join(os.path.dirname(__file__), "..")
+
+
+def _clear_results(exp):
+    for pattern in exp.results:
+        for path in glob.glob(os.path.join(REPO_ROOT, pattern)):
+            os.remove(path)
 
 
 def _run_stage(name, stage, fn, run_start):
@@ -1147,6 +1195,7 @@ def main():
         if os.path.isfile(log_path):
             os.remove(log_path)
         if exp.data_fn and not args.plots_only:
+            _clear_results(exp)
             _run_stage(exp.name, f"collecting data ({idx + 1}/{len(todo)})", exp.data_fn, run_start)
         if exp.plot_fn and not args.data_only:
             _run_stage(exp.name, f"plotting ({idx + 1}/{len(todo)})", exp.plot_fn, run_start)

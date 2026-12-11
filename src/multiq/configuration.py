@@ -70,6 +70,9 @@ class MultiQConfig:
     arch_padding: int
     animation: bool = False
 
+    # Seed for MultiQ's simulated annealing (bundler and grid placement), set at the start of every compilation
+    seed: int = 42
+
     # Results Settings
     results_dir: str = "results/multiq"
 
@@ -77,6 +80,9 @@ class MultiQConfig:
         if self.scheduling_strategy not in ["asap", "graph_coloring"]:
              logging.error(f"Invalid scheduling_strategy: {self.scheduling_strategy}. Must be 'asap' or 'graph_coloring'.")
              raise ValueError(f"Unknown scheduling_strategy: {self.scheduling_strategy}")
+        if self.grid_rows not in (1, 2):
+            raise ValueError(f"grid_rows is {self.grid_rows}, but it is the number of storage zones and must be "
+                             "1 (single storage zone) or 2 (one on each side of the entanglement zone)")
 
     @classmethod
     def from_config(cls, config_dict: dict) -> 'MultiQConfig':
@@ -96,9 +102,6 @@ class MultiQConfig:
                     raise ValueError("YAML file content must be a dictionary.")
                 return cls.from_config(config_dict)
         
-        except FileNotFoundError:
-            logging.warning(f"Configuration file '{filepath}' not found. Using default values.")
-            return cls()
         except yaml.YAMLError as e:
             logging.error(f"Error parsing YAML in '{filepath}': {e}")
             raise

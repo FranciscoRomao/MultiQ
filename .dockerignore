@@ -1,0 +1,12 @@
+# Environments are created inside the image; results are written to the mounted results/ folder.
+.git
+.venv
+compilers/atomique/.venv
+**/__pycache__
+results
+lixo
+*.pdf
+*.zip
+.pdm-build
+.vscode
+.claude

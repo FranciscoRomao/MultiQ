@@ -162,7 +162,11 @@ def run_powermove_merge_benchmarks(benchmark_set: list[str], arch_spec_path: str
         metrics = _compile_one(merged_path, target)
     except Exception as e:
         # PowerMove's grid only covers the entanglement zone, so large merged sets may not fit.
-        warn("PowerMove", f"could not compile merged set of size {len(benchmark_set)} ({e}), skipping")
+        warn(
+            "PowerMove",
+            f"could not compile merged set of size {len(benchmark_set)} ({e}), skipping. "
+            "Expected: a known limitation of the PowerMove baseline, not a MultiQ error (drawn as x in Figure 12).",
+        )
         return
 
     data = pd.DataFrame(

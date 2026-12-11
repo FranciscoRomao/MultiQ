@@ -1,9 +1,0 @@
-{
-  "cir_fidelity": 6.77442146790974e-10,
-  "cir_fidelity_1q_gate": 0.12348428476586328,
-  "cir_fidelity_2q_gate": 0.0008038919767727246,
-  "cir_fidelity_2q_gate_for_idle": 1,
-  "cir_fidelity_atom_transfer": 0.033854168910505224,
-  "cir_fidelity_coherence": 0.00020158149931794072,
-  "cir_duration": 258710.62385703094
-}
