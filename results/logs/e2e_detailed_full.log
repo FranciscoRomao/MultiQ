@@ -1,0 +1,2 @@
+/MultiQ/scripts/run_evaluation.py:518: MatplotlibDeprecationWarning: hatch must consist of a string of "*+-./OX\ox|" or None, but found the following invalid values ",". Passing invalid values is deprecated since 3.4 and will become an error in 3.11.
+  mpatches.Patch(facecolor=bars.patches[0].get_facecolor(), hatch=bars.patches[0].get_hatch(),

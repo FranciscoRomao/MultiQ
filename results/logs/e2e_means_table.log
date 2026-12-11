@@ -1,0 +1,13 @@
+Wrote results/plots/e2e_means_table.tex
+  Set 4: Fidelity ZAC=63.20, MultiQ (1 Row)=63.79, MultiQ (2 Row)=63.75, PowerMove=57.62, QMAP=58.02, ZAP=62.87, PachinQo=34.93
+  Set 6: Fidelity ZAC=65.05, MultiQ (1 Row)=64.46, MultiQ (2 Row)=65.02, PowerMove=58.52, QMAP=60.65, ZAP=65.33, PachinQo=40.69
+  Set 8: Fidelity ZAC=68.01, MultiQ (1 Row)=66.28, MultiQ (2 Row)=66.67, PowerMove=63.59, QMAP=64.25, ZAP=68.17, PachinQo=49.07
+  Set 10: Fidelity ZAC=67.83, MultiQ (1 Row)=65.51, MultiQ (2 Row)=65.79, PowerMove=63.13, QMAP=64.57, ZAP=67.93, PachinQo=45.93
+  Set 12: Fidelity ZAC=62.39, MultiQ (1 Row)=56.65, MultiQ (2 Row)=59.50, PowerMove=55.73, QMAP=59.40, ZAP=62.35, PachinQo=37.10
+  Set 14: Fidelity ZAC=63.79, MultiQ (1 Row)=54.79, MultiQ (2 Row)=60.21, PowerMove=57.87, QMAP=60.58, ZAP=63.73, PachinQo=41.45
+  Set 4: Time ZAC=9.13, MultiQ (1 Row)=8.30, MultiQ (2 Row)=8.35, PowerMove=22.51, QMAP=17.01, ZAP=10.61, PachinQo=56.33
+  Set 6: Time ZAC=8.66, MultiQ (1 Row)=8.90, MultiQ (2 Row)=8.32, PowerMove=19.59, QMAP=14.56, ZAP=9.14, PachinQo=31.94
+  Set 8: Time ZAC=7.43, MultiQ (1 Row)=9.18, MultiQ (2 Row)=8.73, PowerMove=18.40, QMAP=13.64, ZAP=8.32, PachinQo=35.64
+  Set 10: Time ZAC=7.65, MultiQ (1 Row)=10.25, MultiQ (2 Row)=9.91, PowerMove=18.88, QMAP=13.36, ZAP=8.51, PachinQo=37.60
+  Set 12: Time ZAC=8.91, MultiQ (1 Row)=16.35, MultiQ (2 Row)=12.46, PowerMove=24.13, QMAP=15.32, ZAP=10.21, PachinQo=50.21
+  Set 14: Time ZAC=8.45, MultiQ (1 Row)=19.26, MultiQ (2 Row)=12.73, PowerMove=22.07, QMAP=14.68, ZAP=9.66, PachinQo=43.43

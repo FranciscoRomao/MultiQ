@@ -1,0 +1,720 @@
+[18:45:36] [INFO] multiq: Starting layout bin packing with SA
+[18:45:36] [INFO] multiq: --------------------------------------------------
+[18:45:36] [INFO] multiq:   Optimization complete
+[18:45:36] [INFO] multiq:   Results:
+[18:45:36] [INFO] multiq:    Initial cost: 0.035
+[18:45:36] [INFO] multiq:    Best cost: 0.035
+[18:45:36] [INFO] multiq:    Improvement: 0.000 (0.0%)
+[18:45:36] [INFO] multiq:    Total iterations: 87
+[18:45:36] [INFO] multiq:    Overall acceptance rate: 0.898
+[18:45:36] [INFO] multiq:    Neighbor generation failures: 38
+[18:45:36] [INFO] multiq: Result bin 0: ['dj-30.qasm', 'bv-30.qasm', 'qft-30.qasm', 'ghz-30.qasm', 'graphstate-30.qasm', 'qpeinexact-30.qasm']
+[18:45:36] [INFO] multiq: Number of grid cols: 38
+[18:45:36] [INFO] multiq: Starting compilation for bin 0 with 6 tiles
+[INFO]               Time for scheduling: 5.507469177246094e-05s
+[INFO]               Time for scheduling: 3.933906555175781e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 44.335278
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 95.966708
+[INFO]               Time for scheduling: 5.1975250244140625e-05s
+[INFO]               Time for scheduling: 3.457069396972656e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 120.278523
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 71.921448
+[INFO]               Time for scheduling: 0.0007059574127197266s
+[INFO]               Time for scheduling: 0.0006933212280273438s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 2291.991512
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 2357.987033
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 42.550434
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 95.753955
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 70.759390
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 113.234196
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 2280.495959
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 2347.496090
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[18:48:40] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 1840.00
+[18:48:40] [INFO] multiq: There are 6 active tiles before routing.
+[18:48:40] [INFO] multiq: Removing tile_id (0, 24) as it has finished
+[18:48:40] [INFO] multiq: Removing tile_id (0, 6) as it has finished
+[18:48:40] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[18:48:40] [INFO] multiq: Removing tile_id (0, 18) as it has finished
+[18:48:40] [INFO] multiq: Removing tile_id (0, 12) as it has finished
+[18:48:40] [INFO] multiq: Removing tile_id (0, 30) as it has finished
+[18:48:40] [INFO] multiq: Total runtimes:
+[18:48:40] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/dj-30.qasm) at (0,0): 16450.437515010977 ms
+[18:48:40] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/bv-30.qasm) at (0,6): 5980.461978421215 ms
+[18:48:40] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/qft-30.qasm) at (0,12): 100194.22932265235 ms
+[18:48:40] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/ghz-30.qasm) at (0,18): 16450.437515010977 ms
+[18:48:40] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate-30.qasm) at (0,24): 2969.564080196406 ms
+[18:48:40] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/qpeinexact-30.qasm) at (0,30): 137617.94176127273 ms
+[18:48:40] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[18:48:40] [INFO] multiq: Starting fidelity simulation for bin 0 with 6 tiles
+[18:48:40] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/dj-30.qasm is equivalent after compilation.
+[18:48:40] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/bv-30.qasm is equivalent after compilation.
+[18:48:41] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/qft-30.qasm is equivalent after compilation.
+[18:48:41] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/ghz-30.qasm is equivalent after compilation.
+[18:48:41] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate-30.qasm is equivalent after compilation.
+[18:48:41] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/qpeinexact-30.qasm is equivalent after compilation.
+[18:48:43] [INFO] multiq: Starting layout bin packing with SA
+[18:48:43] [INFO] multiq: --------------------------------------------------
+[18:48:43] [INFO] multiq:   Optimization complete
+[18:48:43] [INFO] multiq:   Results:
+[18:48:43] [INFO] multiq:    Initial cost: 0.443
+[18:48:43] [INFO] multiq:    Best cost: 0.443
+[18:48:43] [INFO] multiq:    Improvement: 0.000 (0.0%)
+[18:48:43] [INFO] multiq:    Total iterations: 87
+[18:48:43] [INFO] multiq:    Overall acceptance rate: 1.000
+[18:48:43] [INFO] multiq:    Neighbor generation failures: 39
+[18:48:43] [INFO] multiq: Result bin 0: ['dj-30.qasm', 'graphstate-30.qasm', 'ghz-30.qasm', 'qft-30.qasm', 'qpeinexact-30.qasm', 'bv-30.qasm']
+[18:48:43] [INFO] multiq: Number of grid cols: 38
+[18:48:43] [INFO] multiq: Starting compilation for bin 0 with 6 tiles
+[INFO]               Time for scheduling: 5.793571472167969e-05s
+[INFO]               Time for scheduling: 3.4809112548828125e-05s
+[INFO]               Time for scheduling: 5.626678466796875e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 114.590545
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 88.326790
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 71.212528
+[INFO]               Time for scheduling: 4.291534423828125e-05s
+[INFO] ZAC: SA-based placement
+[INFO]               Time for scheduling: 0.0006415843963623047s
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 42.059554
+[INFO]               Time for scheduling: 0.0006475448608398438s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 2214.604848
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 2282.882453
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 41.045904
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 69.005255
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 102.782352
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 85.286164
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 2192.872625
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 2259.041569
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[18:53:24] [INFO] multiq: Finished placement optimisation. Best contention: 1825.00
+[18:53:24] [INFO] multiq: There are 6 active tiles before routing.
+[18:53:24] [INFO] multiq: Removing tile_id (0, 20) as it has finished
+[18:53:24] [INFO] multiq: Removing tile_id (0, 32) as it has finished
+[18:53:24] [INFO] multiq: Removing tile_id (0, 14) as it has finished
+[18:53:24] [INFO] multiq: Removing tile_id (0, 26) as it has finished
+[18:53:24] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[18:53:24] [INFO] multiq: Removing tile_id (0, 7) as it has finished
+[18:53:24] [INFO] multiq: Total runtimes:
+[18:53:24] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/qft-30.qasm) at (0,0): 97172.07275296563 ms
+[18:53:24] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/qpeinexact-30.qasm) at (0,7): 132676.79487782705 ms
+[18:53:24] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/dj-30.qasm) at (0,14): 16249.990691746592 ms
+[18:53:24] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate-30.qasm) at (0,20): 2806.277945321874 ms
+[18:53:24] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/ghz-30.qasm) at (0,26): 16206.934294244395 ms
+[18:53:24] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/bv-30.qasm) at (0,32): 5956.320839193648 ms
+[18:53:24] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[18:53:24] [INFO] multiq: Starting fidelity simulation for bin 0 with 6 tiles
+[18:53:25] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/qft-30.qasm is equivalent after compilation.
+[18:53:25] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/qpeinexact-30.qasm is equivalent after compilation.
+[18:53:25] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/dj-30.qasm is equivalent after compilation.
+[18:53:25] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate-30.qasm is equivalent after compilation.
+[18:53:25] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/ghz-30.qasm is equivalent after compilation.
+[18:53:25] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/bv-30.qasm is equivalent after compilation.
+[18:53:28] [INFO] multiq: Starting layout bin packing with SA
+[18:53:28] [INFO] multiq: --------------------------------------------------
+[18:53:28] [INFO] multiq:   Optimization complete
+[18:53:28] [INFO] multiq:   Results:
+[18:53:28] [INFO] multiq:    Initial cost: 0.035
+[18:53:28] [INFO] multiq:    Best cost: 0.035
+[18:53:28] [INFO] multiq:    Improvement: 0.000 (0.0%)
+[18:53:28] [INFO] multiq:    Total iterations: 87
+[18:53:28] [INFO] multiq:    Overall acceptance rate: 0.898
+[18:53:28] [INFO] multiq:    Neighbor generation failures: 38
+[18:53:28] [INFO] multiq: Result bin 0: ['dj-30.qasm', 'bv-30.qasm', 'qft-30.qasm', 'ghz-30.qasm', 'graphstate-30.qasm', 'qpeinexact-30.qasm']
+[18:53:28] [INFO] multiq: Number of grid cols: 38
+[18:53:28] [INFO] multiq: Starting compilation for bin 0 with 6 tiles
+[INFO]               Time for scheduling: 4.601478576660156e-05s
+[INFO]               Time for scheduling: 6.937980651855469e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 44.497329
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 95.667127
+[INFO]               Time for scheduling: 6.175041198730469e-05s
+[INFO]               Time for scheduling: 4.076957702636719e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 119.292572
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 71.921448
+[INFO]               Time for scheduling: 0.0007238388061523438s
+[INFO]               Time for scheduling: 0.0006935596466064453s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 2292.218450
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 2358.585908
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 42.582099
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 95.491495
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 70.827013
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 113.589574
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 2282.801025
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 2350.285690
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[18:56:32] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 1825.00
+[18:56:32] [INFO] multiq: There are 6 active tiles before routing.
+[18:56:32] [INFO] multiq: Removing tile_id (0, 24) as it has finished
+[18:56:32] [INFO] multiq: Removing tile_id (0, 6) as it has finished
+[18:56:32] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[18:56:32] [INFO] multiq: Removing tile_id (0, 18) as it has finished
+[18:56:33] [INFO] multiq: Removing tile_id (0, 12) as it has finished
+[18:56:33] [INFO] multiq: Removing tile_id (0, 30) as it has finished
+[18:56:33] [INFO] multiq: Total runtimes:
+[18:56:33] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/dj-30.qasm) at (0,0): 15023.758794686477 ms
+[18:56:33] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/bv-30.qasm) at (0,6): 5821.431029364144 ms
+[18:56:33] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/qft-30.qasm) at (0,12): 97693.94975632512 ms
+[18:56:33] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/ghz-30.qasm) at (0,18): 15037.894720187749 ms
+[18:56:33] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate-30.qasm) at (0,24): 2901.0604362119175 ms
+[18:56:33] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/qpeinexact-30.qasm) at (0,30): 135249.74226826074 ms
+[18:56:33] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[18:56:33] [INFO] multiq: Starting fidelity simulation for bin 0 with 6 tiles
+[18:56:33] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/dj-30.qasm is equivalent after compilation.
+[18:56:33] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/bv-30.qasm is equivalent after compilation.
+[18:56:33] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/qft-30.qasm is equivalent after compilation.
+[18:56:33] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/ghz-30.qasm is equivalent after compilation.
+[18:56:33] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate-30.qasm is equivalent after compilation.
+[18:56:33] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/qpeinexact-30.qasm is equivalent after compilation.
+[18:56:36] [INFO] multiq: Starting layout bin packing with SA
+[18:56:36] [INFO] multiq: --------------------------------------------------
+[18:56:36] [INFO] multiq:   Optimization complete
+[18:56:36] [INFO] multiq:   Results:
+[18:56:36] [INFO] multiq:    Initial cost: 0.515
+[18:56:36] [INFO] multiq:    Best cost: 0.515
+[18:56:36] [INFO] multiq:    Improvement: 0.000 (0.0%)
+[18:56:36] [INFO] multiq:    Total iterations: 87
+[18:56:36] [INFO] multiq:    Overall acceptance rate: 0.922
+[18:56:36] [INFO] multiq:    Neighbor generation failures: 23
+[18:56:36] [INFO] multiq: Result bin 0: ['dj-30.qasm', 'ghz-30.qasm', 'qft-30.qasm', 'bv-30.qasm', 'qpeinexact-30.qasm', 'graphstate-30.qasm']
+[18:56:36] [INFO] multiq: Number of grid cols: 38
+[18:56:36] [INFO] multiq: Starting compilation for bin 0 with 6 tiles
+[INFO]               Time for scheduling: 7.009506225585938e-05s
+[INFO]               Time for scheduling: 6.604194641113281e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 98.807945
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 71.627956
+[INFO]               Time for scheduling: 4.1961669921875e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 43.353225
+[INFO]               Time for scheduling: 4.506111145019531e-05s
+[INFO]               Time for scheduling: 0.0007030963897705078s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 117.733062
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 2243.937311
+[INFO]               Time for scheduling: 0.0007526874542236328s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 2310.928869
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 41.593684
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 97.175078
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 69.905376
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 110.654769
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 2219.739001
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 2286.519291
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[19:01:04] [INFO] multiq: Finished placement optimisation. Best contention: 1861.00
+[19:01:04] [INFO] multiq: There are 6 active tiles before routing.
+[19:01:04] [INFO] multiq: Removing tile_id (0, 30) as it has finished
+[19:01:04] [INFO] multiq: Removing tile_id (0, 18) as it has finished
+[19:01:04] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[19:01:04] [INFO] multiq: Removing tile_id (0, 6) as it has finished
+[19:01:04] [INFO] multiq: Removing tile_id (0, 12) as it has finished
+[19:01:04] [INFO] multiq: Removing tile_id (0, 24) as it has finished
+[19:01:04] [INFO] multiq: Total runtimes:
+[19:01:04] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/dj-30.qasm) at (0,0): 15826.374673858443 ms
+[19:01:04] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/ghz-30.qasm) at (0,6): 15813.127890421338 ms
+[19:01:04] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/qft-30.qasm) at (0,12): 98053.82400434758 ms
+[19:01:04] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/bv-30.qasm) at (0,18): 6078.347497885816 ms
+[19:01:04] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/qpeinexact-30.qasm) at (0,24): 133271.96183407155 ms
+[19:01:04] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate-30.qasm) at (0,30): 3034.9783099820297 ms
+[19:01:05] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[19:01:05] [INFO] multiq: Starting fidelity simulation for bin 0 with 6 tiles
+[19:01:05] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/dj-30.qasm is equivalent after compilation.
+[19:01:05] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/ghz-30.qasm is equivalent after compilation.
+[19:01:05] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/qft-30.qasm is equivalent after compilation.
+[19:01:05] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/bv-30.qasm is equivalent after compilation.
+[19:01:05] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/qpeinexact-30.qasm is equivalent after compilation.
+[19:01:05] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate-30.qasm is equivalent after compilation.
+[19:01:08] [INFO] multiq: Starting layout bin packing with SA
+[19:01:08] [INFO] multiq: --------------------------------------------------
+[19:01:08] [INFO] multiq:   Optimization complete
+[19:01:08] [INFO] multiq:   Results:
+[19:01:08] [INFO] multiq:    Initial cost: 0.183
+[19:01:08] [INFO] multiq:    Best cost: 0.183
+[19:01:08] [INFO] multiq:    Improvement: 0.000 (0.0%)
+[19:01:08] [INFO] multiq:    Total iterations: 87
+[19:01:08] [INFO] multiq:    Overall acceptance rate: 0.898
+[19:01:08] [INFO] multiq:    Neighbor generation failures: 38
+[19:01:08] [INFO] multiq: Result bin 0: ['dj-30.qasm', 'ghz-30.qasm', 'qft-30.qasm', 'bv-30.qasm', 'qpeinexact-30.qasm', 'graphstate-30.qasm']
+[19:01:08] [INFO] multiq: Number of grid cols: 38
+[19:01:08] [INFO] multiq: Starting compilation for bin 0 with 6 tiles
+[INFO]               Time for scheduling: 5.9604644775390625e-05s
+[INFO]               Time for scheduling: 5.626678466796875e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 94.615082
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 72.081352
+[INFO]               Time for scheduling: 3.719329833984375e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 43.603828
+[INFO]               Time for scheduling: 3.695487976074219e-05s
+[INFO] ZAC: SA-based placement
+[INFO]               Time for scheduling: 0.0006272792816162109s
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 123.437367
+[INFO]               Time for scheduling: 0.0008597373962402344s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 2292.218450
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 2358.585908
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 42.631247
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 94.602380
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 71.088640
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 117.856315
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 2292.218450
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 2358.585908
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[19:04:08] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 1852.00
+[19:04:08] [INFO] multiq: There are 6 active tiles before routing.
+[19:04:08] [INFO] multiq: Removing tile_id (0, 24) as it has finished
+[19:04:08] [INFO] multiq: Removing tile_id (0, 20) as it has finished
+[19:04:08] [INFO] multiq: Removing tile_id (0, 12) as it has finished
+[19:04:08] [INFO] multiq: Removing tile_id (0, 16) as it has finished
+[19:04:09] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[19:04:09] [INFO] multiq: Removing tile_id (0, 6) as it has finished
+[19:04:09] [INFO] multiq: Total runtimes:
+[19:04:09] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/qft-30.qasm) at (0,0): 97541.07628362322 ms
+[19:04:09] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/qpeinexact-30.qasm) at (0,6): 134890.5359652116 ms
+[19:04:09] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/dj-30.qasm) at (0,12): 16331.037478827102 ms
+[19:04:09] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/ghz-30.qasm) at (0,16): 16347.619485633266 ms
+[19:04:09] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/bv-30.qasm) at (0,20): 5724.877402235961 ms
+[19:04:09] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate-30.qasm) at (0,24): 2805.467732171643 ms
+[19:04:09] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[19:04:09] [INFO] multiq: Starting fidelity simulation for bin 0 with 6 tiles
+[19:04:09] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/qft-30.qasm is equivalent after compilation.
+[19:04:09] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/qpeinexact-30.qasm is equivalent after compilation.
+[19:04:09] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/dj-30.qasm is equivalent after compilation.
+[19:04:09] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/ghz-30.qasm is equivalent after compilation.
+[19:04:09] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/bv-30.qasm is equivalent after compilation.
+[19:04:09] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate-30.qasm is equivalent after compilation.
+[19:04:12] [INFO] multiq: Starting layout bin packing with SA
+[19:04:12] [INFO] multiq: --------------------------------------------------
+[19:04:12] [INFO] multiq:   Optimization complete
+[19:04:12] [INFO] multiq:   Results:
+[19:04:12] [INFO] multiq:    Initial cost: 0.517
+[19:04:12] [INFO] multiq:    Best cost: 0.517
+[19:04:12] [INFO] multiq:    Improvement: 0.000 (0.0%)
+[19:04:12] [INFO] multiq:    Total iterations: 87
+[19:04:12] [INFO] multiq:    Overall acceptance rate: 0.958
+[19:04:12] [INFO] multiq:    Neighbor generation failures: 39
+[19:04:12] [INFO] multiq: Result bin 0: ['qpeinexact-30.qasm', 'dj-30.qasm', 'bv-30.qasm', 'graphstate-30.qasm', 'ghz-30.qasm', 'qft-30.qasm']
+[19:04:12] [INFO] multiq: Number of grid cols: 38
+[19:04:12] [INFO] multiq: Starting compilation for bin 0 with 6 tiles
+[INFO]               Time for scheduling: 4.935264587402344e-05s
+[INFO]               Time for scheduling: 5.0067901611328125e-05s
+[INFO]               Time for scheduling: 3.647804260253906e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-based placement
+[INFO]               Time for scheduling: 5.888938903808594e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 44.035815
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 119.645898
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 97.683623
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 71.627956
+[INFO]               Time for scheduling: 0.0006811618804931641s
+[INFO]               Time for scheduling: 0.0007631778717041016s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 2337.487628
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 2271.434034
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 41.593684
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 97.084594
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 69.885564
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 110.480793
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 2247.246042
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 2314.390534
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[19:08:44] [INFO] multiq: Finished placement optimisation. Best contention: 1825.00
+[19:08:44] [INFO] multiq: There are 6 active tiles before routing.
+[19:08:44] [INFO] multiq: Removing tile_id (0, 18) as it has finished
+[19:08:44] [INFO] multiq: Removing tile_id (0, 12) as it has finished
+[19:08:44] [INFO] multiq: Removing tile_id (0, 6) as it has finished
+[19:08:44] [INFO] multiq: Removing tile_id (0, 24) as it has finished
+[19:08:45] [INFO] multiq: Removing tile_id (0, 30) as it has finished
+[19:08:45] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[19:08:45] [INFO] multiq: Total runtimes:
+[19:08:45] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/qpeinexact-30.qasm) at (0,0): 136202.39729343756 ms
+[19:08:45] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/dj-30.qasm) at (0,6): 16050.211172085159 ms
+[19:08:45] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/bv-30.qasm) at (0,12): 6078.570746056163 ms
+[19:08:45] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate-30.qasm) at (0,18): 2911.2233567157514 ms
+[19:08:45] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/ghz-30.qasm) at (0,24): 16050.372435709858 ms
+[19:08:45] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/qft-30.qasm) at (0,30): 99196.37559491413 ms
+[19:08:45] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[19:08:45] [INFO] multiq: Starting fidelity simulation for bin 0 with 6 tiles
+[19:08:45] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/qpeinexact-30.qasm is equivalent after compilation.
+[19:08:45] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/dj-30.qasm is equivalent after compilation.
+[19:08:45] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/bv-30.qasm is equivalent after compilation.
+[19:08:45] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate-30.qasm is equivalent after compilation.
+[19:08:45] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/ghz-30.qasm is equivalent after compilation.
+[19:08:45] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/qft-30.qasm is equivalent after compilation.
+[19:08:48] [INFO] multiq: Starting layout bin packing with SA
+[19:08:48] [INFO] multiq: --------------------------------------------------
+[19:08:48] [INFO] multiq:   Optimization complete
+[19:08:48] [INFO] multiq:   Results:
+[19:08:48] [INFO] multiq:    Initial cost: 0.183
+[19:08:48] [INFO] multiq:    Best cost: 0.183
+[19:08:48] [INFO] multiq:    Improvement: 0.000 (0.0%)
+[19:08:48] [INFO] multiq:    Total iterations: 87
+[19:08:48] [INFO] multiq:    Overall acceptance rate: 0.898
+[19:08:48] [INFO] multiq:    Neighbor generation failures: 38
+[19:08:48] [INFO] multiq: Result bin 0: ['dj-30.qasm', 'ghz-30.qasm', 'qft-30.qasm', 'bv-30.qasm', 'qpeinexact-30.qasm', 'graphstate-30.qasm']
+[19:08:48] [INFO] multiq: Number of grid cols: 38
+[19:08:48] [INFO] multiq: Starting compilation for bin 0 with 6 tiles
+[INFO]               Time for scheduling: 6.246566772460938e-05s
+[INFO]               Time for scheduling: 5.650520324707031e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 94.615082
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 72.081352
+[INFO]               Time for scheduling: 3.981590270996094e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 43.603828
+[INFO]               Time for scheduling: 0.0006842613220214844s
+[INFO]               Time for scheduling: 3.528594970703125e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 123.437367
+[INFO] ZAC: SA-based placement
+[INFO]               Time for scheduling: 0.0006642341613769531s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 2292.218450
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 2358.585908
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 42.631247
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 94.602380
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 71.088640
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 117.856315
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 2287.502779
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 2353.329847
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[19:11:48] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 1852.00
+[19:11:48] [INFO] multiq: There are 6 active tiles before routing.
+[19:11:48] [INFO] multiq: Removing tile_id (0, 24) as it has finished
+[19:11:48] [INFO] multiq: Removing tile_id (0, 20) as it has finished
+[19:11:48] [INFO] multiq: Removing tile_id (0, 12) as it has finished
+[19:11:48] [INFO] multiq: Removing tile_id (0, 16) as it has finished
+[19:11:48] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[19:11:48] [INFO] multiq: Removing tile_id (0, 6) as it has finished
+[19:11:48] [INFO] multiq: Total runtimes:
+[19:11:48] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/qft-30.qasm) at (0,0): 96866.01028567672 ms
+[19:11:48] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/qpeinexact-30.qasm) at (0,6): 135749.89648474246 ms
+[19:11:48] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/dj-30.qasm) at (0,12): 14846.922805270007 ms
+[19:11:48] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/ghz-30.qasm) at (0,16): 14863.504812076171 ms
+[19:11:48] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/bv-30.qasm) at (0,20): 5738.826283643977 ms
+[19:11:48] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate-30.qasm) at (0,24): 2805.467732171643 ms
+[19:11:48] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[19:11:48] [INFO] multiq: Starting fidelity simulation for bin 0 with 6 tiles
+[19:11:49] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/qft-30.qasm is equivalent after compilation.
+[19:11:49] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/qpeinexact-30.qasm is equivalent after compilation.
+[19:11:49] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/dj-30.qasm is equivalent after compilation.
+[19:11:49] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/ghz-30.qasm is equivalent after compilation.
+[19:11:49] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/bv-30.qasm is equivalent after compilation.
+[19:11:49] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate-30.qasm is equivalent after compilation.
+[19:11:51] [INFO] multiq: Starting layout bin packing with SA
+[19:11:51] [INFO] multiq: --------------------------------------------------
+[19:11:51] [INFO] multiq:   Optimization complete
+[19:11:51] [INFO] multiq:   Results:
+[19:11:51] [INFO] multiq:    Initial cost: 0.517
+[19:11:51] [INFO] multiq:    Best cost: 0.517
+[19:11:51] [INFO] multiq:    Improvement: 0.000 (0.0%)
+[19:11:51] [INFO] multiq:    Total iterations: 87
+[19:11:51] [INFO] multiq:    Overall acceptance rate: 0.958
+[19:11:51] [INFO] multiq:    Neighbor generation failures: 39
+[19:11:51] [INFO] multiq: Result bin 0: ['qpeinexact-30.qasm', 'dj-30.qasm', 'bv-30.qasm', 'graphstate-30.qasm', 'ghz-30.qasm', 'qft-30.qasm']
+[19:11:51] [INFO] multiq: Number of grid cols: 38
+[19:11:51] [INFO] multiq: Starting compilation for bin 0 with 6 tiles
+[INFO]               Time for scheduling: 5.745887756347656e-05s
+[INFO]               Time for scheduling: 4.076957702636719e-05s
+[INFO]               Time for scheduling: 3.457069396972656e-05s
+[INFO]               Time for scheduling: 5.412101745605469e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 43.199181
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 119.349599
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 96.132346
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 71.921448
+[INFO]               Time for scheduling: 0.0007252693176269531s
+[INFO] ZAC: SA-based placement
+[INFO]               Time for scheduling: 0.0007107257843017578s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 2358.575927
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 2290.937134
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 42.582099
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 95.641417
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 70.840755
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 113.352075
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 2282.438285
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 2350.314351
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[19:16:29] [INFO] multiq: Finished placement optimisation. Best contention: 1846.00
+[19:16:29] [INFO] multiq: There are 6 active tiles before routing.
+[19:16:29] [INFO] multiq: Removing tile_id (0, 18) as it has finished
+[19:16:29] [INFO] multiq: Removing tile_id (0, 12) as it has finished
+[19:16:29] [INFO] multiq: Removing tile_id (0, 6) as it has finished
+[19:16:29] [INFO] multiq: Removing tile_id (0, 24) as it has finished
+[19:16:29] [INFO] multiq: Removing tile_id (0, 30) as it has finished
+[19:16:30] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[19:16:30] [INFO] multiq: Total runtimes:
+[19:16:30] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/qpeinexact-30.qasm) at (0,0): 135223.9429441031 ms
+[19:16:30] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/dj-30.qasm) at (0,6): 14988.62896918752 ms
+[19:16:30] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/bv-30.qasm) at (0,12): 5747.796388560895 ms
+[19:16:30] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate-30.qasm) at (0,18): 2946.0469729764163 ms
+[19:16:30] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/ghz-30.qasm) at (0,24): 14982.39973457726 ms
+[19:16:30] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/qft-30.qasm) at (0,30): 97666.87099855197 ms
+[19:16:30] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[19:16:30] [INFO] multiq: Starting fidelity simulation for bin 0 with 6 tiles
+[19:16:30] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/qpeinexact-30.qasm is equivalent after compilation.
+[19:16:30] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/dj-30.qasm is equivalent after compilation.
+[19:16:30] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/bv-30.qasm is equivalent after compilation.
+[19:16:30] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate-30.qasm is equivalent after compilation.
+[19:16:30] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/ghz-30.qasm is equivalent after compilation.
+[19:16:30] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/qft-30.qasm is equivalent after compilation.
+[19:16:33] [INFO] multiq: Starting layout bin packing with SA
+[19:16:33] [INFO] multiq: --------------------------------------------------
+[19:16:33] [INFO] multiq:   Optimization complete
+[19:16:33] [INFO] multiq:   Results:
+[19:16:33] [INFO] multiq:    Initial cost: 0.183
+[19:16:33] [INFO] multiq:    Best cost: 0.183
+[19:16:33] [INFO] multiq:    Improvement: 0.000 (0.0%)
+[19:16:33] [INFO] multiq:    Total iterations: 87
+[19:16:33] [INFO] multiq:    Overall acceptance rate: 0.898
+[19:16:33] [INFO] multiq:    Neighbor generation failures: 38
+[19:16:33] [INFO] multiq: Result bin 0: ['dj-30.qasm', 'ghz-30.qasm', 'qft-30.qasm', 'bv-30.qasm', 'qpeinexact-30.qasm', 'graphstate-30.qasm']
+[19:16:33] [INFO] multiq: Number of grid cols: 38
+[19:16:33] [INFO] multiq: Starting compilation for bin 0 with 6 tiles
+[INFO]               Time for scheduling: 5.602836608886719e-05s
+[INFO]               Time for scheduling: 5.078315734863281e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 94.615082
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 72.081352
+[INFO]               Time for scheduling: 3.552436828613281e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 43.603828
+[INFO]               Time for scheduling: 3.647804260253906e-05s
+[INFO]               Time for scheduling: 0.0006318092346191406s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 123.437367
+[INFO]               Time for scheduling: 0.0008625984191894531s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 2292.218450
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 2358.585908
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 42.631247
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 94.602380
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 71.088640
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 117.856315
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 2287.502779
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 2353.329847
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[19:19:32] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 1852.00
+[19:19:32] [INFO] multiq: There are 6 active tiles before routing.
+[19:19:32] [INFO] multiq: Removing tile_id (0, 24) as it has finished
+[19:19:32] [INFO] multiq: Removing tile_id (0, 20) as it has finished
+[19:19:32] [INFO] multiq: Removing tile_id (0, 12) as it has finished
+[19:19:32] [INFO] multiq: Removing tile_id (0, 16) as it has finished
+[19:19:32] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[19:19:32] [INFO] multiq: Removing tile_id (0, 6) as it has finished
+[19:19:32] [INFO] multiq: Total runtimes:
+[19:19:32] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/qft-30.qasm) at (0,0): 96866.01028567672 ms
+[19:19:32] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/qpeinexact-30.qasm) at (0,6): 135749.89648474246 ms
+[19:19:32] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/dj-30.qasm) at (0,12): 14846.922805270007 ms
+[19:19:32] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/ghz-30.qasm) at (0,16): 14863.504812076171 ms
+[19:19:32] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/bv-30.qasm) at (0,20): 5738.826283643977 ms
+[19:19:32] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate-30.qasm) at (0,24): 2805.467732171643 ms
+[19:19:33] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[19:19:33] [INFO] multiq: Starting fidelity simulation for bin 0 with 6 tiles
+[19:19:33] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/qft-30.qasm is equivalent after compilation.
+[19:19:33] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/qpeinexact-30.qasm is equivalent after compilation.
+[19:19:33] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/dj-30.qasm is equivalent after compilation.
+[19:19:33] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/ghz-30.qasm is equivalent after compilation.
+[19:19:33] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/bv-30.qasm is equivalent after compilation.
+[19:19:33] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate-30.qasm is equivalent after compilation.
+[19:19:36] [INFO] multiq: Starting layout bin packing with SA
+[19:19:36] [INFO] multiq: --------------------------------------------------
+[19:19:36] [INFO] multiq:   Optimization complete
+[19:19:36] [INFO] multiq:   Results:
+[19:19:36] [INFO] multiq:    Initial cost: 0.517
+[19:19:36] [INFO] multiq:    Best cost: 0.517
+[19:19:36] [INFO] multiq:    Improvement: 0.000 (0.0%)
+[19:19:36] [INFO] multiq:    Total iterations: 87
+[19:19:36] [INFO] multiq:    Overall acceptance rate: 0.958
+[19:19:36] [INFO] multiq:    Neighbor generation failures: 39
+[19:19:36] [INFO] multiq: Result bin 0: ['qpeinexact-30.qasm', 'dj-30.qasm', 'bv-30.qasm', 'graphstate-30.qasm', 'ghz-30.qasm', 'qft-30.qasm']
+[19:19:36] [INFO] multiq: Number of grid cols: 38
+[19:19:36] [INFO] multiq: Starting compilation for bin 0 with 6 tiles
+[INFO]               Time for scheduling: 4.029273986816406e-05s
+[INFO]               Time for scheduling: 5.459785461425781e-05s
+[INFO]               Time for scheduling: 3.4809112548828125e-05s
+[INFO]               Time for scheduling: 5.2928924560546875e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 44.472547
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 120.870711
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 95.804525
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 71.921448
+[INFO]               Time for scheduling: 0.0006740093231201172s
+[INFO]               Time for scheduling: 0.0006525516510009766s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 2356.161856
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 2290.211762
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 42.582099
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 70.957417
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 95.491495
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 113.132377
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 2284.831349
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 2352.962675
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[19:24:12] [INFO] multiq: Finished placement optimisation. Best contention: 1825.00
+[19:24:12] [INFO] multiq: There are 6 active tiles before routing.
+[19:24:12] [INFO] multiq: Removing tile_id (0, 18) as it has finished
+[19:24:12] [INFO] multiq: Removing tile_id (0, 12) as it has finished
+[19:24:12] [INFO] multiq: Removing tile_id (0, 6) as it has finished
+[19:24:12] [INFO] multiq: Removing tile_id (0, 24) as it has finished
+[19:24:13] [INFO] multiq: Removing tile_id (0, 30) as it has finished
+[19:24:13] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[19:24:13] [INFO] multiq: Total runtimes:
+[19:24:13] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/qpeinexact-30.qasm) at (0,0): 134934.27723337125 ms
+[19:24:13] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/dj-30.qasm) at (0,6): 14930.87283314381 ms
+[19:24:13] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/bv-30.qasm) at (0,12): 5748.675545826608 ms
+[19:24:13] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate-30.qasm) at (0,18): 2968.6628614899237 ms
+[19:24:13] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/ghz-30.qasm) at (0,24): 14930.87283314381 ms
+[19:24:13] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/qft-30.qasm) at (0,30): 97256.92996143417 ms
+[19:24:13] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[19:24:13] [INFO] multiq: Starting fidelity simulation for bin 0 with 6 tiles
+[19:24:13] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/qpeinexact-30.qasm is equivalent after compilation.
+[19:24:13] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/dj-30.qasm is equivalent after compilation.
+[19:24:13] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/bv-30.qasm is equivalent after compilation.
+[19:24:13] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate-30.qasm is equivalent after compilation.
+[19:24:13] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/ghz-30.qasm is equivalent after compilation.
+[19:24:13] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/qft-30.qasm is equivalent after compilation.

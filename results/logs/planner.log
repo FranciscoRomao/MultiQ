@@ -1,0 +1,1190 @@
+[17:00:21] [INFO] multiq: Result bin 0: ['cat_n22.qasm']
+[17:00:21] [INFO] multiq: Number of grid cols: 38
+[17:00:21] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 3.647804260253906e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 45.947822
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 45.947822
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:00:33] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:00:33] [INFO] multiq: There are 1 active tiles before routing.
+[17:00:33] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:00:33] [INFO] multiq: Total runtimes:
+[17:00:33] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/cat_n22.qasm) at (0,0): 7350.449286477021 ms
+[17:00:33] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:00:33] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:00:33] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/cat_n22.qasm is equivalent after compilation.
+[17:00:33] [INFO] multiq: Result bin 0: ['ghz_n23.qasm']
+[17:00:33] [INFO] multiq: Number of grid cols: 38
+[17:00:33] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 4.220008850097656e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 47.996794
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 47.996794
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:00:45] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:00:45] [INFO] multiq: There are 1 active tiles before routing.
+[17:00:45] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:00:45] [INFO] multiq: Total runtimes:
+[17:00:45] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/ghz_n23.qasm) at (0,0): 7873.940191585898 ms
+[17:00:45] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:00:45] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:00:45] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/ghz_n23.qasm is equivalent after compilation.
+[17:00:45] [INFO] multiq: Result bin 0: ['wstate_n27.qasm']
+[17:00:45] [INFO] multiq: Number of grid cols: 38
+[17:00:45] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 5.435943603515625e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 109.854950
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 109.854950
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:00:57] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:00:57] [INFO] multiq: There are 1 active tiles before routing.
+[17:00:57] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:00:57] [INFO] multiq: Total runtimes:
+[17:00:57] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/wstate_n27.qasm) at (0,0): 15945.209051577553 ms
+[17:00:57] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:00:57] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:00:57] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/wstate_n27.qasm is equivalent after compilation.
+[17:00:58] [INFO] multiq: Result bin 0: ['dj_n26.qasm']
+[17:00:58] [INFO] multiq: Number of grid cols: 38
+[17:00:58] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 3.337860107421875e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 67.593576
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 65.375268
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:01:07] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:01:07] [INFO] multiq: There are 1 active tiles before routing.
+[17:01:07] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:01:07] [INFO] multiq: Total runtimes:
+[17:01:07] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/dj_n26.qasm) at (0,0): 8521.060990474954 ms
+[17:01:07] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:01:07] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:01:07] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/dj_n26.qasm is equivalent after compilation.
+[17:01:07] [INFO] multiq: Result bin 0: ['swap_test_n25.qasm']
+[17:01:07] [INFO] multiq: Number of grid cols: 38
+[17:01:07] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 8.726119995117188e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 246.913928
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 229.262896
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:01:22] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:01:22] [INFO] multiq: There are 1 active tiles before routing.
+[17:01:22] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:01:22] [INFO] multiq: Total runtimes:
+[17:01:22] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/swap_test_n25.qasm) at (0,0): 21356.518478282764 ms
+[17:01:22] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:01:22] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:01:23] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/swap_test_n25.qasm is equivalent after compilation.
+[17:01:23] [INFO] multiq: Result bin 0: ['qaoa_maxcut_n14.qasm']
+[17:01:23] [INFO] multiq: Number of grid cols: 38
+[17:01:23] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 4.839897155761719e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 144.831559
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 134.060901
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:01:34] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:01:34] [INFO] multiq: There are 1 active tiles before routing.
+[17:01:35] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:01:35] [INFO] multiq: Total runtimes:
+[17:01:35] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/qaoa_maxcut_n14.qasm) at (0,0): 7161.531712625582 ms
+[17:01:35] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:01:35] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:01:35] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/qaoa_maxcut_n14.qasm is equivalent after compilation.
+[17:01:35] [INFO] multiq: Result bin 0: ['dj_n16.qasm']
+[17:01:35] [INFO] multiq: Number of grid cols: 38
+[17:01:35] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 2.6941299438476562e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 37.560004
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 37.203670
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:01:44] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:01:44] [INFO] multiq: There are 1 active tiles before routing.
+[17:01:44] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:01:44] [INFO] multiq: Total runtimes:
+[17:01:44] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/dj_n16.qasm) at (0,0): 4921.916109301565 ms
+[17:01:44] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:01:44] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:01:44] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/dj_n16.qasm is equivalent after compilation.
+[17:01:44] [INFO] multiq: Result bin 0: ['bv_n14.qasm']
+[17:01:44] [INFO] multiq: Number of grid cols: 38
+[17:01:44] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 2.384185791015625e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 33.597856
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 31.998666
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:01:53] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:01:53] [INFO] multiq: There are 1 active tiles before routing.
+[17:01:53] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:01:53] [INFO] multiq: Total runtimes:
+[17:01:53] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/bv_n14.qasm) at (0,0): 4265.542413013658 ms
+[17:01:53] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:01:53] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:01:54] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/bv_n14.qasm is equivalent after compilation.
+[17:01:54] [INFO] multiq: Result bin 0: ['hamsim_n18.qasm']
+[17:01:54] [INFO] multiq: Number of grid cols: 38
+[17:01:54] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 2.6941299438476562e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 37.820724
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 37.820724
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:02:05] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:02:05] [INFO] multiq: There are 1 active tiles before routing.
+[17:02:05] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:02:05] [INFO] multiq: Total runtimes:
+[17:02:05] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/hamsim_n18.qasm) at (0,0): 7552.191741213914 ms
+[17:02:05] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:02:05] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:02:05] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/hamsim_n18.qasm is equivalent after compilation.
+[17:02:05] [INFO] multiq: Result bin 0: ['graphstate_n20.qasm']
+[17:02:05] [INFO] multiq: Number of grid cols: 38
+[17:02:05] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 2.384185791015625e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 62.147124
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 55.648035
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:02:17] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:02:17] [INFO] multiq: There are 1 active tiles before routing.
+[17:02:17] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:02:17] [INFO] multiq: Total runtimes:
+[17:02:17] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate_n20.qasm) at (0,0): 4041.210960278259 ms
+[17:02:17] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:02:17] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:02:17] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate_n20.qasm is equivalent after compilation.
+[17:02:17] [INFO] multiq: Result bin 0: ['bv_n19.qasm']
+[17:02:17] [INFO] multiq: Number of grid cols: 38
+[17:02:17] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 2.9802322387695312e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 45.246720
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 45.100448
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:02:26] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:02:26] [INFO] multiq: There are 1 active tiles before routing.
+[17:02:26] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:02:26] [INFO] multiq: Total runtimes:
+[17:02:26] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/bv_n19.qasm) at (0,0): 5940.747548116217 ms
+[17:02:26] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:02:26] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:02:27] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/bv_n19.qasm is equivalent after compilation.
+[17:02:27] [INFO] multiq: Result bin 0: ['multiply_n13.qasm']
+[17:02:27] [INFO] multiq: Number of grid cols: 38
+[17:02:27] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 4.863739013671875e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 94.777121
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 89.679518
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:02:44] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:02:44] [INFO] multiq: There are 1 active tiles before routing.
+[17:02:44] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:02:44] [INFO] multiq: Total runtimes:
+[17:02:44] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/multiply_n13.qasm) at (0,0): 10137.986573114684 ms
+[17:02:44] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:02:44] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:02:44] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/multiply_n13.qasm is equivalent after compilation.
+[17:02:44] [INFO] multiq: Result bin 0: ['knn_n25.qasm']
+[17:02:44] [INFO] multiq: Number of grid cols: 38
+[17:02:44] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 8.368492126464844e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 246.913928
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 229.262896
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:02:59] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:02:59] [INFO] multiq: There are 1 active tiles before routing.
+[17:02:59] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:02:59] [INFO] multiq: Total runtimes:
+[17:02:59] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/knn_n25.qasm) at (0,0): 21356.518478282764 ms
+[17:02:59] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:02:59] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:02:59] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/knn_n25.qasm is equivalent after compilation.
+[17:02:59] [INFO] multiq: Result bin 0: ['wstate_n24.qasm']
+[17:02:59] [INFO] multiq: Number of grid cols: 38
+[17:02:59] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 4.744529724121094e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 98.183880
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 98.183880
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:03:12] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:03:12] [INFO] multiq: There are 1 active tiles before routing.
+[17:03:12] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:03:12] [INFO] multiq: Total runtimes:
+[17:03:12] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/wstate_n24.qasm) at (0,0): 15720.689697996722 ms
+[17:03:12] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:03:12] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:03:12] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/wstate_n24.qasm is equivalent after compilation.
+[17:03:12] [INFO] multiq: Result bin 0: ['cat_n22.qasm']
+[17:03:12] [INFO] multiq: Number of grid cols: 38
+[17:03:12] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 2.86102294921875e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 49.161921
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 49.161921
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:03:23] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:03:23] [INFO] multiq: There are 1 active tiles before routing.
+[17:03:23] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:03:23] [INFO] multiq: Total runtimes:
+[17:03:23] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/cat_n22.qasm) at (0,0): 7220.168580248026 ms
+[17:03:23] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:03:23] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:03:23] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/cat_n22.qasm is equivalent after compilation.
+[17:03:23] [INFO] multiq: Result bin 0: ['ghz_n23.qasm']
+[17:03:23] [INFO] multiq: Number of grid cols: 38
+[17:03:23] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 3.123283386230469e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 51.353496
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 51.353496
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:03:35] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:03:35] [INFO] multiq: There are 1 active tiles before routing.
+[17:03:35] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:03:35] [INFO] multiq: Total runtimes:
+[17:03:35] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/ghz_n23.qasm) at (0,0): 7554.580492871413 ms
+[17:03:35] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:03:35] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:03:35] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/ghz_n23.qasm is equivalent after compilation.
+[17:03:35] [INFO] multiq: Result bin 0: ['wstate_n27.qasm']
+[17:03:35] [INFO] multiq: Number of grid cols: 38
+[17:03:35] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 5.340576171875e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 117.994224
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 117.994224
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:03:47] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:03:47] [INFO] multiq: There are 1 active tiles before routing.
+[17:03:47] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:03:47] [INFO] multiq: Total runtimes:
+[17:03:47] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/wstate_n27.qasm) at (0,0): 18935.27387460348 ms
+[17:03:47] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:03:47] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:03:47] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/wstate_n27.qasm is equivalent after compilation.
+[17:03:47] [INFO] multiq: Result bin 0: ['dj_n26.qasm']
+[17:03:47] [INFO] multiq: Number of grid cols: 38
+[17:03:47] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 4.2438507080078125e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 68.119528
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 68.119528
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:03:57] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:03:57] [INFO] multiq: There are 1 active tiles before routing.
+[17:03:57] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:03:57] [INFO] multiq: Total runtimes:
+[17:03:57] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/dj_n26.qasm) at (0,0): 8510.274630786686 ms
+[17:03:57] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:03:57] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:03:57] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/dj_n26.qasm is equivalent after compilation.
+[17:03:57] [INFO] multiq: Result bin 0: ['swap_test_n25.qasm']
+[17:03:57] [INFO] multiq: Number of grid cols: 38
+[17:03:57] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 9.894371032714844e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 241.273155
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 218.236702
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:04:13] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:04:13] [INFO] multiq: There are 1 active tiles before routing.
+[17:04:13] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:04:13] [INFO] multiq: Total runtimes:
+[17:04:13] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/swap_test_n25.qasm) at (0,0): 22094.79520689829 ms
+[17:04:13] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:04:13] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:04:13] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/swap_test_n25.qasm is equivalent after compilation.
+[17:04:13] [INFO] multiq: Result bin 0: ['qaoa_maxcut_n14.qasm']
+[17:04:13] [INFO] multiq: Number of grid cols: 38
+[17:04:13] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 4.863739013671875e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 143.743615
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 129.823017
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:04:25] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:04:25] [INFO] multiq: There are 1 active tiles before routing.
+[17:04:25] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:04:25] [INFO] multiq: Total runtimes:
+[17:04:25] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/qaoa_maxcut_n14.qasm) at (0,0): 6694.700441912674 ms
+[17:04:25] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:04:25] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:04:25] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/qaoa_maxcut_n14.qasm is equivalent after compilation.
+[17:04:25] [INFO] multiq: Result bin 0: ['dj_n16.qasm']
+[17:04:25] [INFO] multiq: Number of grid cols: 38
+[17:04:25] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 2.6226043701171875e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 39.213212
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 39.162619
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:04:34] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:04:34] [INFO] multiq: There are 1 active tiles before routing.
+[17:04:34] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:04:34] [INFO] multiq: Total runtimes:
+[17:04:34] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/dj_n16.qasm) at (0,0): 5003.108926984825 ms
+[17:04:34] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:04:34] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:04:34] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/dj_n16.qasm is equivalent after compilation.
+[17:04:34] [INFO] multiq: Result bin 0: ['bv_n14.qasm']
+[17:04:34] [INFO] multiq: Number of grid cols: 38
+[17:04:34] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 2.3603439331054688e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 35.895385
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 34.833042
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:04:43] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:04:43] [INFO] multiq: There are 1 active tiles before routing.
+[17:04:43] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:04:43] [INFO] multiq: Total runtimes:
+[17:04:43] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/bv_n14.qasm) at (0,0): 4389.67977738128 ms
+[17:04:43] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:04:43] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:04:44] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/bv_n14.qasm is equivalent after compilation.
+[17:04:44] [INFO] multiq: Result bin 0: ['hamsim_n18.qasm']
+[17:04:44] [INFO] multiq: Number of grid cols: 38
+[17:04:44] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 2.9802322387695312e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 40.560285
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 40.131705
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:04:55] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:04:55] [INFO] multiq: There are 1 active tiles before routing.
+[17:04:55] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:04:55] [INFO] multiq: Total runtimes:
+[17:04:55] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/hamsim_n18.qasm) at (0,0): 7067.023297419082 ms
+[17:04:55] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:04:55] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:04:55] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/hamsim_n18.qasm is equivalent after compilation.
+[17:04:55] [INFO] multiq: Result bin 0: ['graphstate_n20.qasm']
+[17:04:55] [INFO] multiq: Number of grid cols: 38
+[17:04:55] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 2.4557113647460938e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 66.725899
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 62.483236
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:05:07] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:05:07] [INFO] multiq: There are 1 active tiles before routing.
+[17:05:07] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:05:07] [INFO] multiq: Total runtimes:
+[17:05:07] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate_n20.qasm) at (0,0): 4248.585752746101 ms
+[17:05:07] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:05:07] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:05:07] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate_n20.qasm is equivalent after compilation.
+[17:05:07] [INFO] multiq: Result bin 0: ['bv_n19.qasm']
+[17:05:07] [INFO] multiq: Number of grid cols: 38
+[17:05:07] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 2.765655517578125e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 49.399877
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 47.809676
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:05:16] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:05:16] [INFO] multiq: There are 1 active tiles before routing.
+[17:05:16] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:05:16] [INFO] multiq: Total runtimes:
+[17:05:16] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/bv_n19.qasm) at (0,0): 5879.924893186189 ms
+[17:05:16] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:05:16] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:05:16] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/bv_n19.qasm is equivalent after compilation.
+[17:05:17] [INFO] multiq: Result bin 0: ['multiply_n13.qasm']
+[17:05:17] [INFO] multiq: Number of grid cols: 38
+[17:05:17] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 4.3392181396484375e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 100.153679
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 96.311080
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:05:34] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:05:34] [INFO] multiq: There are 1 active tiles before routing.
+[17:05:34] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:05:34] [INFO] multiq: Total runtimes:
+[17:05:34] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/multiply_n13.qasm) at (0,0): 10781.646762436536 ms
+[17:05:34] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:05:34] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:05:34] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/multiply_n13.qasm is equivalent after compilation.
+[17:05:34] [INFO] multiq: Result bin 0: ['knn_n25.qasm']
+[17:05:34] [INFO] multiq: Number of grid cols: 38
+[17:05:34] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 9.465217590332031e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 241.273155
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 218.236702
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:05:50] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:05:50] [INFO] multiq: There are 1 active tiles before routing.
+[17:05:50] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:05:50] [INFO] multiq: Total runtimes:
+[17:05:50] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/knn_n25.qasm) at (0,0): 22094.79520689829 ms
+[17:05:50] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:05:50] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:05:50] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/knn_n25.qasm is equivalent after compilation.
+[17:05:50] [INFO] multiq: Result bin 0: ['wstate_n24.qasm']
+[17:05:50] [INFO] multiq: Number of grid cols: 38
+[17:05:50] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 4.696846008300781e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 105.185778
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 105.185778
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:06:01] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:06:01] [INFO] multiq: There are 1 active tiles before routing.
+[17:06:01] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:06:01] [INFO] multiq: Total runtimes:
+[17:06:01] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/wstate_n24.qasm) at (0,0): 16334.913288766757 ms
+[17:06:01] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:06:01] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:06:02] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/wstate_n24.qasm is equivalent after compilation.
+[17:06:02] [INFO] multiq: Result bin 0: ['cat_n22.qasm']
+[17:06:02] [INFO] multiq: Number of grid cols: 38
+[17:06:02] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 4.029273986816406e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 49.799514
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 49.302742
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:06:13] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:06:13] [INFO] multiq: There are 1 active tiles before routing.
+[17:06:13] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:06:13] [INFO] multiq: Total runtimes:
+[17:06:13] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/cat_n22.qasm) at (0,0): 6731.612438856225 ms
+[17:06:13] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:06:13] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:06:13] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/cat_n22.qasm is equivalent after compilation.
+[17:06:13] [INFO] multiq: Result bin 0: ['ghz_n23.qasm']
+[17:06:13] [INFO] multiq: Number of grid cols: 38
+[17:06:13] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 3.337860107421875e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 51.862973
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 51.796696
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:06:24] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:06:24] [INFO] multiq: There are 1 active tiles before routing.
+[17:06:24] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:06:24] [INFO] multiq: Total runtimes:
+[17:06:24] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/ghz_n23.qasm) at (0,0): 7495.340586487297 ms
+[17:06:24] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:06:24] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:06:25] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/ghz_n23.qasm is equivalent after compilation.
+[17:06:25] [INFO] multiq: Result bin 0: ['wstate_n27.qasm']
+[17:06:25] [INFO] multiq: Number of grid cols: 38
+[17:06:25] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 6.413459777832031e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 119.612120
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 118.750979
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:06:37] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:06:37] [INFO] multiq: There are 1 active tiles before routing.
+[17:06:37] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:06:37] [INFO] multiq: Total runtimes:
+[17:06:37] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/wstate_n27.qasm) at (0,0): 19303.946457520233 ms
+[17:06:37] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:06:37] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:06:37] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/wstate_n27.qasm is equivalent after compilation.
+[17:06:37] [INFO] multiq: Result bin 0: ['dj_n26.qasm']
+[17:06:37] [INFO] multiq: Number of grid cols: 38
+[17:06:37] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 3.910064697265625e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 69.367950
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 69.223934
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:06:46] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:06:46] [INFO] multiq: There are 1 active tiles before routing.
+[17:06:46] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:06:46] [INFO] multiq: Total runtimes:
+[17:06:46] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/dj_n26.qasm) at (0,0): 8256.940654940914 ms
+[17:06:46] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:06:46] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:06:47] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/dj_n26.qasm is equivalent after compilation.
+[17:06:47] [INFO] multiq: Result bin 0: ['swap_test_n25.qasm']
+[17:06:47] [INFO] multiq: Number of grid cols: 38
+[17:06:47] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 0.00011420249938964844s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 254.213448
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 221.441876
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:07:02] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:07:02] [INFO] multiq: There are 1 active tiles before routing.
+[17:07:02] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:07:02] [INFO] multiq: Total runtimes:
+[17:07:02] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/swap_test_n25.qasm) at (0,0): 22948.724981205778 ms
+[17:07:02] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:07:02] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:07:02] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/swap_test_n25.qasm is equivalent after compilation.
+[17:07:02] [INFO] multiq: Result bin 0: ['qaoa_maxcut_n14.qasm']
+[17:07:02] [INFO] multiq: Number of grid cols: 38
+[17:07:02] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 4.887580871582031e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 160.925608
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 153.384279
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:07:13] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:07:13] [INFO] multiq: There are 1 active tiles before routing.
+[17:07:13] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:07:13] [INFO] multiq: Total runtimes:
+[17:07:13] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/qaoa_maxcut_n14.qasm) at (0,0): 10214.052037858484 ms
+[17:07:13] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:07:13] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:07:13] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/qaoa_maxcut_n14.qasm is equivalent after compilation.
+[17:07:13] [INFO] multiq: Result bin 0: ['dj_n16.qasm']
+[17:07:13] [INFO] multiq: Number of grid cols: 38
+[17:07:13] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 2.5510787963867188e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 41.992885
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 41.631828
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:07:22] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:07:22] [INFO] multiq: There are 1 active tiles before routing.
+[17:07:23] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:07:23] [INFO] multiq: Total runtimes:
+[17:07:23] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/dj_n16.qasm) at (0,0): 4884.707853819984 ms
+[17:07:23] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:07:23] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:07:23] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/dj_n16.qasm is equivalent after compilation.
+[17:07:23] [INFO] multiq: Result bin 0: ['bv_n14.qasm']
+[17:07:23] [INFO] multiq: Number of grid cols: 38
+[17:07:23] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 2.3365020751953125e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 36.130403
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 36.130403
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:07:32] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:07:32] [INFO] multiq: There are 1 active tiles before routing.
+[17:07:32] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:07:32] [INFO] multiq: Total runtimes:
+[17:07:32] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/bv_n14.qasm) at (0,0): 4245.4350749131845 ms
+[17:07:32] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:07:32] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:07:32] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/bv_n14.qasm is equivalent after compilation.
+[17:07:32] [INFO] multiq: Result bin 0: ['hamsim_n18.qasm']
+[17:07:32] [INFO] multiq: Number of grid cols: 38
+[17:07:32] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 2.956390380859375e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 40.829101
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 40.829101
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:07:42] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:07:42] [INFO] multiq: There are 1 active tiles before routing.
+[17:07:42] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:07:42] [INFO] multiq: Total runtimes:
+[17:07:42] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/hamsim_n18.qasm) at (0,0): 7276.164122600043 ms
+[17:07:42] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:07:42] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:07:42] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/hamsim_n18.qasm is equivalent after compilation.
+[17:07:42] [INFO] multiq: Result bin 0: ['graphstate_n20.qasm']
+[17:07:42] [INFO] multiq: Number of grid cols: 38
+[17:07:42] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 2.3365020751953125e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 67.528810
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 63.481336
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:07:54] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:07:54] [INFO] multiq: There are 1 active tiles before routing.
+[17:07:54] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:07:54] [INFO] multiq: Total runtimes:
+[17:07:54] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate_n20.qasm) at (0,0): 3761.164149140416 ms
+[17:07:54] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:07:54] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:07:54] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate_n20.qasm is equivalent after compilation.
+[17:07:54] [INFO] multiq: Result bin 0: ['bv_n19.qasm']
+[17:07:54] [INFO] multiq: Number of grid cols: 38
+[17:07:54] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 2.86102294921875e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 49.458101
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 49.308381
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:08:03] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:08:03] [INFO] multiq: There are 1 active tiles before routing.
+[17:08:03] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:08:03] [INFO] multiq: Total runtimes:
+[17:08:03] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/bv_n19.qasm) at (0,0): 5975.121436058278 ms
+[17:08:03] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:08:03] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:08:03] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/bv_n19.qasm is equivalent after compilation.
+[17:08:03] [INFO] multiq: Result bin 0: ['multiply_n13.qasm']
+[17:08:03] [INFO] multiq: Number of grid cols: 38
+[17:08:03] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 4.3392181396484375e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 104.105587
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 101.808507
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:08:20] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:08:20] [INFO] multiq: There are 1 active tiles before routing.
+[17:08:20] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:08:20] [INFO] multiq: Total runtimes:
+[17:08:20] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/multiply_n13.qasm) at (0,0): 10424.316737318331 ms
+[17:08:20] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:08:20] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:08:21] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/multiply_n13.qasm is equivalent after compilation.
+[17:08:21] [INFO] multiq: Result bin 0: ['knn_n25.qasm']
+[17:08:21] [INFO] multiq: Number of grid cols: 38
+[17:08:21] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 8.96453857421875e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 254.213448
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 221.441876
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:08:35] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:08:35] [INFO] multiq: There are 1 active tiles before routing.
+[17:08:35] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:08:35] [INFO] multiq: Total runtimes:
+[17:08:35] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/knn_n25.qasm) at (0,0): 22948.724981205778 ms
+[17:08:35] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:08:35] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:08:36] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/knn_n25.qasm is equivalent after compilation.
+[17:08:36] [INFO] multiq: Result bin 0: ['wstate_n24.qasm']
+[17:08:36] [INFO] multiq: Number of grid cols: 38
+[17:08:36] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 4.887580871582031e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 106.226167
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 106.226167
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:08:47] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:08:47] [INFO] multiq: There are 1 active tiles before routing.
+[17:08:47] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:08:47] [INFO] multiq: Total runtimes:
+[17:08:47] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/wstate_n24.qasm) at (0,0): 14292.461843954849 ms
+[17:08:47] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:08:47] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:08:47] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/wstate_n24.qasm is equivalent after compilation.
+[17:08:48] [INFO] multiq: Result bin 0: ['cat_n22.qasm']
+[17:08:48] [INFO] multiq: Number of grid cols: 38
+[17:08:48] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 3.170967102050781e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 52.324881
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 51.583187
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:08:58] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:08:58] [INFO] multiq: There are 1 active tiles before routing.
+[17:08:58] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:08:58] [INFO] multiq: Total runtimes:
+[17:08:58] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/cat_n22.qasm) at (0,0): 6865.438824148232 ms
+[17:08:58] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:08:58] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:08:59] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/cat_n22.qasm is equivalent after compilation.
+[17:08:59] [INFO] multiq: Result bin 0: ['ghz_n23.qasm']
+[17:08:59] [INFO] multiq: Number of grid cols: 38
+[17:08:59] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 2.9802322387695312e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 54.111307
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 53.606256
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:09:09] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:09:09] [INFO] multiq: There are 1 active tiles before routing.
+[17:09:09] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:09:09] [INFO] multiq: Total runtimes:
+[17:09:09] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/ghz_n23.qasm) at (0,0): 6961.994590552849 ms
+[17:09:09] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:09:09] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:09:09] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/ghz_n23.qasm is equivalent after compilation.
+[17:09:09] [INFO] multiq: Result bin 0: ['wstate_n27.qasm']
+[17:09:09] [INFO] multiq: Number of grid cols: 38
+[17:09:09] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 5.245208740234375e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 125.935385
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 125.159123
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:09:21] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:09:21] [INFO] multiq: There are 1 active tiles before routing.
+[17:09:21] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:09:21] [INFO] multiq: Total runtimes:
+[17:09:21] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/wstate_n27.qasm) at (0,0): 18114.43305233437 ms
+[17:09:21] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:09:21] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:09:21] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/wstate_n27.qasm is equivalent after compilation.
+[17:09:21] [INFO] multiq: Result bin 0: ['dj_n26.qasm']
+[17:09:21] [INFO] multiq: Number of grid cols: 38
+[17:09:21] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 4.696846008300781e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 78.746788
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 75.516400
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:09:30] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:09:30] [INFO] multiq: There are 1 active tiles before routing.
+[17:09:30] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:09:30] [INFO] multiq: Total runtimes:
+[17:09:30] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/dj_n26.qasm) at (0,0): 8346.234266801664 ms
+[17:09:30] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:09:30] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:09:30] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/dj_n26.qasm is equivalent after compilation.
+[17:09:30] [INFO] multiq: Result bin 0: ['swap_test_n25.qasm']
+[17:09:30] [INFO] multiq: Number of grid cols: 38
+[17:09:30] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 9.512901306152344e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 267.546426
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 251.839532
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:09:45] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:09:45] [INFO] multiq: There are 1 active tiles before routing.
+[17:09:45] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:09:45] [INFO] multiq: Total runtimes:
+[17:09:45] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/swap_test_n25.qasm) at (0,0): 23806.577945981768 ms
+[17:09:45] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:09:45] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:09:45] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/swap_test_n25.qasm is equivalent after compilation.
+[17:09:45] [INFO] multiq: Result bin 0: ['qaoa_maxcut_n14.qasm']
+[17:09:45] [INFO] multiq: Number of grid cols: 38
+[17:09:45] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 4.76837158203125e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 154.677407
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 150.175826
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:09:57] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:09:57] [INFO] multiq: There are 1 active tiles before routing.
+[17:09:57] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:09:57] [INFO] multiq: Total runtimes:
+[17:09:57] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/qaoa_maxcut_n14.qasm) at (0,0): 9496.723865059577 ms
+[17:09:57] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:09:57] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:09:57] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/qaoa_maxcut_n14.qasm is equivalent after compilation.
+[17:09:57] [INFO] multiq: Result bin 0: ['dj_n16.qasm']
+[17:09:57] [INFO] multiq: Number of grid cols: 38
+[17:09:57] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 2.6941299438476562e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 46.057353
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 46.014514
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:10:05] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:10:05] [INFO] multiq: There are 1 active tiles before routing.
+[17:10:05] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:10:05] [INFO] multiq: Total runtimes:
+[17:10:05] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/dj_n16.qasm) at (0,0): 5060.888631379635 ms
+[17:10:05] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:10:05] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:10:05] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/dj_n16.qasm is equivalent after compilation.
+[17:10:06] [INFO] multiq: Result bin 0: ['bv_n14.qasm']
+[17:10:06] [INFO] multiq: Number of grid cols: 38
+[17:10:06] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 2.4080276489257812e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 41.296968
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 41.251415
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:10:14] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:10:14] [INFO] multiq: There are 1 active tiles before routing.
+[17:10:14] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:10:14] [INFO] multiq: Total runtimes:
+[17:10:14] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/bv_n14.qasm) at (0,0): 4462.864974694658 ms
+[17:10:14] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:10:14] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:10:14] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/bv_n14.qasm is equivalent after compilation.
+[17:10:14] [INFO] multiq: Result bin 0: ['hamsim_n18.qasm']
+[17:10:14] [INFO] multiq: Number of grid cols: 38
+[17:10:14] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 2.9325485229492188e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 42.936031
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 42.367785
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:10:25] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:10:25] [INFO] multiq: There are 1 active tiles before routing.
+[17:10:25] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:10:25] [INFO] multiq: Total runtimes:
+[17:10:25] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/hamsim_n18.qasm) at (0,0): 7016.875620635672 ms
+[17:10:25] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:10:25] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:10:25] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/hamsim_n18.qasm is equivalent after compilation.
+[17:10:25] [INFO] multiq: Result bin 0: ['graphstate_n20.qasm']
+[17:10:25] [INFO] multiq: Number of grid cols: 38
+[17:10:25] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 2.1219253540039062e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 69.947798
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 67.643340
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:10:36] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:10:36] [INFO] multiq: There are 1 active tiles before routing.
+[17:10:36] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:10:36] [INFO] multiq: Total runtimes:
+[17:10:36] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate_n20.qasm) at (0,0): 4842.869741878645 ms
+[17:10:36] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:10:36] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:10:36] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate_n20.qasm is equivalent after compilation.
+[17:10:36] [INFO] multiq: Result bin 0: ['bv_n19.qasm']
+[17:10:36] [INFO] multiq: Number of grid cols: 38
+[17:10:36] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 2.7418136596679688e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 55.433381
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 54.401311
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:10:45] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:10:45] [INFO] multiq: There are 1 active tiles before routing.
+[17:10:45] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:10:45] [INFO] multiq: Total runtimes:
+[17:10:45] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/bv_n19.qasm) at (0,0): 5844.756195328627 ms
+[17:10:45] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:10:45] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:10:45] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/bv_n19.qasm is equivalent after compilation.
+[17:10:45] [INFO] multiq: Result bin 0: ['multiply_n13.qasm']
+[17:10:45] [INFO] multiq: Number of grid cols: 38
+[17:10:45] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 3.910064697265625e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 110.555312
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 109.781303
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:11:01] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:11:01] [INFO] multiq: There are 1 active tiles before routing.
+[17:11:01] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:11:01] [INFO] multiq: Total runtimes:
+[17:11:01] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/multiply_n13.qasm) at (0,0): 11421.635703695267 ms
+[17:11:01] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:11:01] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:11:01] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/multiply_n13.qasm is equivalent after compilation.
+[17:11:02] [INFO] multiq: Result bin 0: ['knn_n25.qasm']
+[17:11:02] [INFO] multiq: Number of grid cols: 38
+[17:11:02] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 9.012222290039062e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 267.546426
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 251.839532
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:11:16] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:11:16] [INFO] multiq: There are 1 active tiles before routing.
+[17:11:17] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:11:17] [INFO] multiq: Total runtimes:
+[17:11:17] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/knn_n25.qasm) at (0,0): 23806.577945981768 ms
+[17:11:17] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:11:17] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:11:17] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/knn_n25.qasm is equivalent after compilation.
+[17:11:17] [INFO] multiq: Result bin 0: ['wstate_n24.qasm']
+[17:11:17] [INFO] multiq: Number of grid cols: 38
+[17:11:17] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 4.2438507080078125e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 112.279269
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 110.755506
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:11:28] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:11:28] [INFO] multiq: There are 1 active tiles before routing.
+[17:11:28] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:11:28] [INFO] multiq: Total runtimes:
+[17:11:28] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/wstate_n24.qasm) at (0,0): 14934.225115519848 ms
+[17:11:28] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:11:28] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:11:28] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/wstate_n24.qasm is equivalent after compilation.
+[17:11:28] [INFO] multiq: Result bin 0: ['cat_n22.qasm']
+[17:11:28] [INFO] multiq: Number of grid cols: 38
+[17:11:28] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 2.6226043701171875e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 58.393055
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 57.699605
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:11:38] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:11:38] [INFO] multiq: There are 1 active tiles before routing.
+[17:11:38] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:11:38] [INFO] multiq: Total runtimes:
+[17:11:38] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/cat_n22.qasm) at (0,0): 7068.604392173957 ms
+[17:11:38] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:11:38] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:11:38] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/cat_n22.qasm is equivalent after compilation.
+[17:11:38] [INFO] multiq: Result bin 0: ['ghz_n23.qasm']
+[17:11:38] [INFO] multiq: Number of grid cols: 38
+[17:11:38] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 3.1948089599609375e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 61.258236
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 60.546406
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:11:48] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:11:48] [INFO] multiq: There are 1 active tiles before routing.
+[17:11:48] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:11:48] [INFO] multiq: Total runtimes:
+[17:11:48] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/ghz_n23.qasm) at (0,0): 7290.867942838836 ms
+[17:11:48] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:11:48] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:11:48] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/ghz_n23.qasm is equivalent after compilation.
+[17:11:48] [INFO] multiq: Result bin 0: ['wstate_n27.qasm']
+[17:11:48] [INFO] multiq: Number of grid cols: 38
+[17:11:48] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 5.0067901611328125e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 141.504526
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 139.413908
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:11:58] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:11:58] [INFO] multiq: There are 1 active tiles before routing.
+[17:11:58] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:11:58] [INFO] multiq: Total runtimes:
+[17:11:58] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/wstate_n27.qasm) at (0,0): 18505.551136129434 ms
+[17:11:58] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:11:58] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:11:58] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/wstate_n27.qasm is equivalent after compilation.
+[17:11:58] [INFO] multiq: Result bin 0: ['dj_n26.qasm']
+[17:11:58] [INFO] multiq: Number of grid cols: 38
+[17:11:58] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 3.123283386230469e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 86.974186
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 85.722884
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:12:07] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:12:07] [INFO] multiq: There are 1 active tiles before routing.
+[17:12:07] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:12:07] [INFO] multiq: Total runtimes:
+[17:12:07] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/dj_n26.qasm) at (0,0): 8274.94831600537 ms
+[17:12:07] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:12:07] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:12:07] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/dj_n26.qasm is equivalent after compilation.
+[17:12:07] [INFO] multiq: Result bin 0: ['swap_test_n25.qasm']
+[17:12:07] [INFO] multiq: Number of grid cols: 38
+[17:12:07] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 8.106231689453125e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 279.780690
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 271.412896
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:12:21] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:12:21] [INFO] multiq: There are 1 active tiles before routing.
+[17:12:21] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:12:21] [INFO] multiq: Total runtimes:
+[17:12:21] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/swap_test_n25.qasm) at (0,0): 26591.888497862994 ms
+[17:12:21] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:12:21] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:12:22] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/swap_test_n25.qasm is equivalent after compilation.
+[17:12:22] [INFO] multiq: Result bin 0: ['qaoa_maxcut_n14.qasm']
+[17:12:22] [INFO] multiq: Number of grid cols: 38
+[17:12:22] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 4.38690185546875e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 181.346451
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 180.673225
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:12:32] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:12:32] [INFO] multiq: There are 1 active tiles before routing.
+[17:12:32] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:12:32] [INFO] multiq: Total runtimes:
+[17:12:32] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/qaoa_maxcut_n14.qasm) at (0,0): 11701.245453816595 ms
+[17:12:32] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:12:32] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:12:32] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/qaoa_maxcut_n14.qasm is equivalent after compilation.
+[17:12:32] [INFO] multiq: Result bin 0: ['dj_n16.qasm']
+[17:12:32] [INFO] multiq: Number of grid cols: 38
+[17:12:32] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 2.1219253540039062e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 50.286409
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 50.253717
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:12:40] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:12:40] [INFO] multiq: There are 1 active tiles before routing.
+[17:12:40] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:12:40] [INFO] multiq: Total runtimes:
+[17:12:40] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/dj_n16.qasm) at (0,0): 5195.809281740221 ms
+[17:12:40] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:12:40] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:12:40] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/dj_n16.qasm is equivalent after compilation.
+[17:12:40] [INFO] multiq: Result bin 0: ['bv_n14.qasm']
+[17:12:40] [INFO] multiq: Number of grid cols: 38
+[17:12:40] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 2.0503997802734375e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 47.779505
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 47.779505
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:12:48] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:12:48] [INFO] multiq: There are 1 active tiles before routing.
+[17:12:48] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:12:48] [INFO] multiq: Total runtimes:
+[17:12:48] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/bv_n14.qasm) at (0,0): 4612.777648273591 ms
+[17:12:48] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:12:48] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:12:48] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/bv_n14.qasm is equivalent after compilation.
+[17:12:48] [INFO] multiq: Result bin 0: ['hamsim_n18.qasm']
+[17:12:48] [INFO] multiq: Number of grid cols: 38
+[17:12:48] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 2.47955322265625e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 48.981934
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 48.606838
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:12:58] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:12:58] [INFO] multiq: There are 1 active tiles before routing.
+[17:12:58] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:12:58] [INFO] multiq: Total runtimes:
+[17:12:58] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/hamsim_n18.qasm) at (0,0): 7299.348724867115 ms
+[17:12:58] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:12:58] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:12:58] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/hamsim_n18.qasm is equivalent after compilation.
+[17:12:58] [INFO] multiq: Result bin 0: ['graphstate_n20.qasm']
+[17:12:58] [INFO] multiq: Number of grid cols: 38
+[17:12:58] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 1.9311904907226562e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 76.702452
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 75.704463
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:13:09] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:13:09] [INFO] multiq: There are 1 active tiles before routing.
+[17:13:09] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:13:09] [INFO] multiq: Total runtimes:
+[17:13:09] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate_n20.qasm) at (0,0): 5373.154851794515 ms
+[17:13:09] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:13:09] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:13:09] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/graphstate_n20.qasm is equivalent after compilation.
+[17:13:09] [INFO] multiq: Result bin 0: ['bv_n19.qasm']
+[17:13:09] [INFO] multiq: Number of grid cols: 38
+[17:13:09] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 2.5033950805664062e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 61.138607
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 61.121557
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:13:17] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:13:17] [INFO] multiq: There are 1 active tiles before routing.
+[17:13:17] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:13:17] [INFO] multiq: Total runtimes:
+[17:13:17] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/bv_n19.qasm) at (0,0): 6009.593682862358 ms
+[17:13:17] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:13:17] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:13:18] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/bv_n19.qasm is equivalent after compilation.
+[17:13:18] [INFO] multiq: Result bin 0: ['multiply_n13.qasm']
+[17:13:18] [INFO] multiq: Number of grid cols: 38
+[17:13:18] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 4.0531158447265625e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 129.975894
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 129.975894
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:13:31] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:13:31] [INFO] multiq: There are 1 active tiles before routing.
+[17:13:31] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:13:31] [INFO] multiq: Total runtimes:
+[17:13:31] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/multiply_n13.qasm) at (0,0): 15419.931398200646 ms
+[17:13:31] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:13:31] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:13:31] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/multiply_n13.qasm is equivalent after compilation.
+[17:13:31] [INFO] multiq: Result bin 0: ['knn_n25.qasm']
+[17:13:31] [INFO] multiq: Number of grid cols: 38
+[17:13:31] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 8.726119995117188e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 279.780690
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 271.412896
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:13:45] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:13:45] [INFO] multiq: There are 1 active tiles before routing.
+[17:13:45] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:13:45] [INFO] multiq: Total runtimes:
+[17:13:45] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/knn_n25.qasm) at (0,0): 26591.888497862994 ms
+[17:13:45] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:13:45] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:13:45] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/knn_n25.qasm is equivalent after compilation.
+[17:13:45] [INFO] multiq: Result bin 0: ['wstate_n24.qasm']
+[17:13:45] [INFO] multiq: Number of grid cols: 38
+[17:13:45] [INFO] multiq: Starting compilation for bin 0 with 1 tiles
+[INFO]               Time for scheduling: 4.3392181396484375e-05s
+[INFO] ZAC: SA-based placement
+[INFO] ZAC: SA-Based Placer: Iter 0, initial cost: 127.712773
+[INFO] ZAC: SA-Based Placer: Iter 0, cost: 126.022563
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Start
+[INFO] ZAC: Minimum-weight-full-matching-based intermediate placement: Finish
+[17:13:56] [INFO] multiq: Skipping placement SA at grid_rows=1 (contention is invariant to horizontal-only reordering). Contention: 0.00
+[17:13:56] [INFO] multiq: There are 1 active tiles before routing.
+[17:13:56] [INFO] multiq: Removing tile_id (0, 0) as it has finished
+[17:13:56] [INFO] multiq: Total runtimes:
+[17:13:56] [INFO] multiq: Tile (/MultiQ/scripts/baselines/../../data/benchmarks/single/wstate_n24.qasm) at (0,0): 16778.93905688223 ms
+[17:13:56] [INFO] multiq: Compilation finished for bin 0, writing output files...
+[17:13:56] [INFO] multiq: Starting fidelity simulation for bin 0 with 1 tiles
+[17:13:56] [INFO] multiq: Tile /MultiQ/scripts/baselines/../../data/benchmarks/single/wstate_n24.qasm is equivalent after compilation.
