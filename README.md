@@ -174,6 +174,14 @@ ZAP        WARNING: could not compile merged set of size 14 (No valid pair found
 These warnings are expected. They come from the baseline compilers, not from MultiQ: PowerMove's grid only covers the entanglement zone, so the merged circuit does not fit, and ZAP's placer runs out of candidate site pairs.
 The run continues, and Figure 12 marks these missing results with an x.
 
+QMAP places atoms with A* search, which can run out of memory or time on the largest circuits. QMAP then compiles the circuit with its IDS placement instead, and the terminal shows a warning such as:
+
+```text
+QMAP       WARNING: PlacementMethod.astar placement failed on ghz_n23-...-dj_n16.qasm, falling back to PlacementMethod.ids. ...
+```
+
+This warning is also expected and does not come from MultiQ; the circuit is still compiled, so no result is missing.
+
 ## Using MultiQ on other circuits
 
 MultiQ takes a list of OpenQASM 2 circuits and a configuration file describing the QPU and the compiler parameters.

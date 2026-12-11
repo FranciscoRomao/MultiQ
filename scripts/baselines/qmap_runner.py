@@ -289,7 +289,12 @@ def _compile_one(benchmark_path: str, arch_json_str: str) -> dict:
                 print(f"{PLACEMENT_METHOD} with max_nodes={cap} failed on {benchmark_path} ({e}); trying a lower cap")
 
         print(f"{PLACEMENT_METHOD} failed on {benchmark_path} at every max_nodes cap ({last_error})")
-        warn("QMAP", f"{PLACEMENT_METHOD} placement failed on {os.path.basename(benchmark_path)}, falling back to {FALLBACK_PLACEMENT_METHOD}")
+        warn(
+            "QMAP",
+            f"{PLACEMENT_METHOD} placement failed on {os.path.basename(benchmark_path)}, falling back to {FALLBACK_PLACEMENT_METHOD}. "
+            "Expected: a known limitation of the QMAP baseline (A* runs out of memory or time on large circuits), "
+            "not a MultiQ error; QMAP still compiles the circuit with IDS placement.",
+        )
         metrics = _compile_in_subprocess(benchmark_path, arch_json_str, FALLBACK_PLACEMENT_METHOD, ROUTING_METHOD, MAX_NODES_CAPS[-1])
         metrics["placement_method_used"] = f"{FALLBACK_PLACEMENT_METHOD} (fallback from {PLACEMENT_METHOD})"
         return metrics
