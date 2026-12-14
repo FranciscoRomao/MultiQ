@@ -156,7 +156,8 @@ Figure 9 (c) reads the output of `rows_sweep`, so `rows_sweep` must run before t
 MultiQ's bundler and grid placement use simulated annealing with a fixed seed (`seed` in the configuration), so repeated runs of MultiQ give the same results.
 Some baselines rely on heuristics with time limits, so their results can differ slightly between runs.
 The fidelity and execution time results are expected to be within about 5% of the values reported in the paper.
-The compilation times in Figure 13 depend on the CPU and on the load of the machine, so their absolute values can differ more than 5%, while the ordering between the configurations stays the same.
+The compilation times in Figure 13 depend on the CPU and on the load of the machine. Their absolute values can differ substantially between machines, and even between runs on the same machine; two of our runs on the same server differed by 30–50%.
+Compare MultiQ's relative overhead instead (for example, +250% in the paper), which is expected to stay close to the paper's value, while the ordering between the configurations stays the same.
 
 Figure 11 differs from the paper. The paper's run of the bundler was not seeded, so its bundles depended on the random state left by the compilations that ran before it; the artifact seeds it and reproduces the same bundles on every run. The FIFO bars of Figure 11(a) also differ: the paper divided FIFO's total tile width by the number of circuits instead of the number of bins, which is corrected in the artifact.
 
