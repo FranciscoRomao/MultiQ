@@ -16,8 +16,7 @@ MultiQ/
 │   ├── compiler/          Planner, placement, bundling, scheduler, and orchestrator
 │   ├── router/            Movement routing between storage and entanglement zones
 │   ├── checker.py         ZX-calculus-based equivalence checker
-│   ├── simulator.py       Fidelity and execution time model
-│   └── animator/          Optional animation of the compiled atom movements
+│   └── simulator.py       Fidelity and execution time model
 ├── compilers/             Baseline compilers (ZAC, PachinQo, PowerMove, ZAP, Atomique), see compilers/README.md
 ├── config/
 │   ├── multiq/            MultiQ hardware and compiler configurations

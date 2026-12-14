@@ -61,7 +61,6 @@ has_dependency: true
 
 # Output
 enable_verification: true
-animation: false
 arch_padding: 0
 tmp_arch_file: config/zac/tmp_architecture.json
 results_dir: results/custom

@@ -65,10 +65,9 @@ class MultiQConfig:
     has_dependency: bool
     num_aods: int
 
-    # Animator Settings
+    # Timing and layout
     r1q_time: float  # us, duration of a full-row 1q gate
     arch_padding: int
-    animation: bool = False
 
     # Seed for MultiQ's simulated annealing (bundler and grid placement), set at the start of every compilation
     seed: int = 42

@@ -8,7 +8,6 @@ from qiskit import qasm2
 
 from multiq.compiler.planner import Planner
 from multiq.compiler.orchestrator import Orchestrator
-from multiq.animator.animator import Animator
 from multiq.configuration import MultiQConfig
 from multiq.compiler.scheduler import CircuitSelector
 from multiq.checker import Checker, ReconstructionError
@@ -121,11 +120,6 @@ class MultiQ:
                         logger.info(f"Tile {tile.source_name} is equivalent after compilation.")
 
                 verification_time += time.perf_counter() - verification_start
-
-            if self.config.animation:
-                logger.info(f"Producing animation...")
-                anim = Animator(self.config, self.config.grid_rows, self.config.grid_cols)
-                anim.multi_animate(compiler.tiles, os.path.join(self.config.results_dir, f"test_bin{idx}"))
 
         self.timing = {
             "planning": planning_time,
